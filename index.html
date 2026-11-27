@@ -105,38 +105,54 @@ main{max-width:1424px;margin:auto;padding:20px 24px 34px}
 @media(max-width:830px){.hero{gap:18px;padding:20px}.overview{grid-template-columns:1fr 1fr}.grid3{grid-template-columns:1fr}.stages{grid-template-columns:repeat(auto-fit,minmax(130px,1fr))}.cliff span{left:auto;right:5px;text-align:right}}
 @media(max-width:640px){header{padding:10px 14px;gap:9px}.tabs button{padding:6px 9px}main{padding:12px}.hero,.overview,.road-items{grid-template-columns:1fr}.hero{gap:16px}.decision{border:0;border-top:1px solid #5d7969;padding:13px 0 0}.road-items>div+div{border:0;border-top:1px solid var(--line)}.tech>summary span{display:block;margin-left:18px}.k4{grid-template-columns:1fr 1fr}.stage{padding:8px}.runway-card h2 .sub{width:100%}.card h2 .legend{font-size:11px}.stages{gap:5px}.wire{max-width:100%}}
 
+html{scroll-padding-top:82px}body{overflow-wrap:break-word}#player{position:sticky;top:0;z-index:10;background:var(--card);border-bottom:1px solid var(--line)}.playinner{position:relative;display:flex;align-items:center;justify-content:space-between;max-width:1390px;margin:auto;padding:10px 18px;gap:12px}.playtitle span,.story-note small,.exc small,.hero-stats span,.portfolio-head label{font-size:11px;letter-spacing:.05em;font-weight:650}.playtitle span{display:block;color:var(--mut)}.playtitle b{font-size:15px}.playbuttons{display:flex;gap:6px;align-items:center}.playbuttons select,#window{color:var(--ink);background:var(--card);border:1px solid var(--line);font:inherit;font-size:12px}.progressline{height:3px;background:var(--line);position:absolute;bottom:0;left:0;right:0}.progressline i{display:block;background:var(--live);height:100%;transition:width .45s ease}
+.hero-stats{display:flex;gap:30px;margin-top:16px}.hero-stats span{color:#ccdece}.hero-stats b{display:block;color:white;font-size:17px}.story-note{border-left:4px solid var(--live);padding:10px 16px;background:var(--livs);border-radius:0 10px 10px 0;scroll-margin-top:8px}.story-note small{color:var(--live);text-transform:uppercase}.story-note h2{margin:2px 0 4px;font:500 clamp(22px,2.1vw,32px)/1.13 Georgia,serif;letter-spacing:-.025em}.story-note p{font-size:14px;margin:0;color:var(--ink);max-width:100ch}.in-focus{outline:2px solid var(--live);outline-offset:1px}.overview .story-note{grid-column:1/-1}.overview:has(#storyNote){grid-template-columns:1.28fr 1fr}.handoff-line{padding:13px 16px;color:var(--blue);font-weight:650}.deliverables{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}.deliverables>div{padding:14px 16px;border-left:1px solid var(--line)}.deliverables>div:first-child{border:0}.deliverables h3,.exc h3{font-size:15px;line-height:1.25;margin:8px 0 3px}.deliverables p,.exc p,.activity-line p,.col p{font-size:12px;color:var(--mut);margin:3px 0}.state{display:inline-block;border-radius:60px;padding:2px 9px;font-size:11px;font-weight:650}.state.met{background:var(--livs);color:var(--live)}.state.miss{background:var(--blks);color:var(--blk)}.state.risk{background:var(--ambs);color:var(--amb)}.state.track{position:static;background:var(--blues);color:var(--blue)}.state.quiet{background:var(--bg);color:var(--mut)}
+.wave-detail{display:flex;flex-wrap:wrap;gap:8px;padding:12px 16px 0}.wave-detail:empty{display:none}.wave-detail>div{flex:1;min-width:150px;padding:10px;border-radius:8px;border:1px solid var(--line)}.wave-detail b,.wave-detail span:last-child{display:block;margin-top:4px}.wave-detail span:last-child{font-size:12px;color:var(--mut)}
+#p-exe{display:grid;gap:14px;min-width:0}.portfolio-head{border-radius:16px;padding:20px 24px;background:#193f34;color:#f5faf4;display:flex;align-items:center;justify-content:space-between;gap:12px}.portfolio-head h1{font:500 38px Georgia,serif;letter-spacing:-.04em;margin:0}.portfolio-head p:last-child{margin:4px 0 0;font-size:13px}.portfolio-head label{display:grid;gap:4px}.k4 div{background:var(--card)}.k4 small{color:var(--mut)}.exc{display:grid;grid-template-columns:1fr .85fr 1.4fr;gap:18px;padding:14px 16px;border-top:1px solid var(--line);align-items:start}.exc:first-child{border:0}.exc small{color:var(--mut);display:block}.exc b{display:block;font-size:13px;margin-top:4px}.exc h3{margin:4px 0}.empty{padding:6px 16px;color:var(--mut)}#flow strong{font:500 28px Georgia,serif}.activity-line{display:flex;gap:16px;padding:9px 16px;border-top:1px solid var(--line)}.activity-line time{width:58px;flex:none;color:var(--mut);font-size:12px}.activity-line b{font-size:13px}.pipe,.col,.exc>div{min-width:0}.col>p{margin:2px 4px 8px}.card #window{color:inherit}
+@media(max-width:700px){html{scroll-padding-top:120px}.playinner{flex-wrap:wrap;gap:5px;padding:6px 12px 9px}.playtitle{display:flex;gap:7px;align-items:baseline}.playtitle b{font-size:13px}.playbuttons{width:100%}.playbuttons button,.playbuttons select{padding:6px 8px;font-size:12px}.portfolio-head h1{font-size:28px}.exc{grid-template-columns:1fr;gap:6px}.portfolio-head{flex-wrap:wrap}.deliverables{grid-template-columns:1fr 1fr}.deliverables>div{padding:10px}.overview:has(#storyNote){grid-template-columns:1fr}.hero-stats{gap:12px}.hero-stats span{font-size:10px}.story-note p{font-size:13px}.pipe{grid-template-columns:repeat(5,minmax(165px,1fr))}.wave-detail b{font-size:13px}}
 </style></head><body>
 <header>
  <div class="brand"><span class="brand-mark" aria-hidden="true">K</span><strong>Kenko</strong><span>Revenue review</span></div>
  <div class="tabs" role="tablist" aria-label="Revenue views"></div>
 </header>
-<main>
+<nav id="player" aria-label="Guided walkthrough"><div class="playinner">
+ <div class="playtitle"><span id="chapterCount"></span><b id="chapterName"></b></div>
+ <div class="playbuttons"><button class="btn" id="play">Start walkthrough</button><button class="btn ghost" id="step">Next</button><button class="btn ghost" id="reset">Restart</button>
+ <select id="pace" aria-label="Reading pace"><option value="9000">Standard pace</option><option value="15000">Leisurely pace</option><option value="4500">Quick pace</option></select></div>
+ <div class="progressline"><i id="progressFill"></i></div></div></nav>
+ <main>
 <section id="p-cmd" role="tabpanel" aria-labelledby="t-cmd">
- <div class="hero">
+ <div class="hero" id="contract">
   <div><p class="eyebrow">Enterprise rollout · Illustrative account</p><h1>Pulse Pilates Co.</h1>
    <p class="deal-line">12 studios <span>·</span> $144k modeled ARR <span>·</span> Mindbody to Kenko</p>
-   <div class="row controls"><button class="btn" id="play">Run walkthrough</button><button class="btn ghost" id="step">Next step</button><button class="btn ghost" id="reset">Reset</button></div>
+   <div class="hero-stats"><span>Committed launch <b>Day 75</b></span><span>Legacy contract ends <b>Day 76</b></span></div>
   </div>
   <aside class="decision"><p class="eyebrow" id="decisionLabel">Next decision</p><h2 id="decisionTitle"></h2><p id="decisionBody"></p></aside>
  </div>
+ <div id="storyNote" class="story-note" aria-live="polite"><div><small id="noteOwner"></small><h2 id="noteTitle"></h2><p id="noteText"></p></div></div>
  <div class="overview">
-  <section class="card"><h2>Promised vs. Delivered</h2><div class="outcomes" id="score"></div></section>
+  <section class="card" id="outcomes"><h2>Promised vs. Delivered</h2><div class="outcomes" id="score"></div></section>
   <section class="card threshold"><h2>Rollout board <a href="#boardTitle">View studios ↓</a></h2><div class="pad"><strong>≥ 80% <small>training in every role</small></strong><p>Coaches, front desk and managers each need to clear the threshold. Data, payments and a named studio champion must also pass.</p><div class="gate-count" id="gateCount"></div></div></section>
  </div>
+ <section class="card" id="intake"><h2>Customer handoff &amp; intake <span class="sub">Pulse Pilates Co.</span></h2><div class="handoff-line" id="people"></div><div class="deliverables" id="inputs"></div></section>
+ <section class="card" id="build"><h2>Implementation workbench <span class="sub">Austin · South Congress</span></h2><div id="workbench" class="deliverables"></div></section>
  <section class="card road"><h2>Crawl / Walk / Run</h2><div class="road-items">
  <div><b>Crawl <small>Weeks 1–4</small></b><p>Sales and Onboarding agree what the studio bought before signature.</p></div>
  <div><b>Walk <small>Months 2–3</small></b><p>Launch the pilot. Release each wave once the prior wave is live and at least 80% activated.</p></div>
  <div><b>Run <small>At scale</small></b><p>Automate repeatable checks. Keep an owner for each exception and review outcomes with the buyer.</p></div>
  </div></section>
- <section class="card runway-card"><h2>Mindbody-to-Kenko Rollout Runway · 12 Studios <span class="sub" id="dayLbl"></span></h2>
+ <section class="card runway-card" id="cutover"><h2>Mindbody-to-Kenko Rollout Runway · 12 Studios <span class="sub" id="dayLbl"></span></h2>
   <div class="pad"><div class="runway" id="runway"></div><div class="ax"><span>Signature target · 14 Dec</span><span>Day 100</span></div></div></section>
  <div class="stages" id="stages"></div>
- <section class="card"><h2 id="boardTitle" tabindex="-1">Studio rollout board <span class="sub">Pilot → Wave 1 → Wave 2</span></h2><div class="pad" id="board"></div></section>
+ <section class="card" id="studios"><h2 id="boardTitle" tabindex="-1">Studio rollout board <span class="sub">Pilot → Wave 1 → Wave 2</span></h2><div id="waveDetail" class="wave-detail"></div><div class="pad" id="board"></div></section>
 </section>
 <section id="p-exe" role="tabpanel" aria-labelledby="t-exe" hidden>
- <div class="card"><h2>Onboarding pipeline · all chain accounts <span class="legend"><span><i style="background:var(--live)"></i>On track</span><span><i style="background:var(--amb)"></i>At risk</span><span><i style="background:var(--blk)"></i>Stuck or blocked</span></span></h2><div class="pad"><div class="pipe" id="pipe"></div><p class="sub" style="margin:10px 0 0">Pulse Pilates is the live emulator account and updates as you run the scenario. Other accounts are fixed examples. ¹ For those accounts, the model counts every studio on an in-flight account as awaiting launch. Flagged ARR is contract value exposed to rollout risk.</p></div></div>
- <div class="card" style="margin-top:14px"><h2>Weekly onboarding summary <span class="row"><span class="sub" id="wkLbl"></span><button class="btn ghost" id="cp">Copy as text</button></span></h2><div class="pad"><div class="k4" id="k4"></div><div class="wk" style="margin-top:14px"><div id="worry"></div><div id="wkr"></div></div></div></div>
-</section>
+ <div class="portfolio-head" id="brief"><div><p class="eyebrow">Sales leadership · Illustrative portfolio</p><h1>Launch forecast</h1><p id="reportDate"></p></div><label>Report window <select id="window"><option value="7">Weekly · 7 days</option><option value="14">Biweekly · 14 days</option></select></label></div>
+ <div class="k4" id="k4"></div>
+ <section class="card" id="exceptions"><h2>Accounts requiring a decision <span class="sub">Ranked by missed commitment, projected delay, then ARR</span></h2><div id="queue"></div></section>
+ <section class="card" id="movement"><h2>Delivery during the period <button class="btn ghost" id="cp">Copy report</button></h2><div class="deliverables" id="flow"></div><div id="activity"></div></section>
+ <section class="card"><h2>Pipeline by stage <span class="sub">Accounts · modeled annual contract value</span></h2><div id="pipe" class="pipe pad"></div></section>
+ </section>
 <details class="tech card" id="tech"><summary>Technical appendix <span>Simulation controls, protocol and implementation</span></summary>
  <div class="pad dev-controls"><label for="persona">Test as</label> <select id="persona"><option value="ae">Account Executive</option><option value="onboarding" selected>Onboarding lead</option><option value="csm">CSM</option></select> <button class="btn ghost" id="wk">Advance 7 days</button>
  <p>Local simulation with sample data. Tool calls, permissions and customer actions are modeled in this file.</p></div>
@@ -161,7 +177,7 @@ const L=[["L01","Austin · South Congress",0],["L02","Austin · Domain",1],["L03
 const CL={L02:[1,1,"Rosa M.",91,94,96],L03:[1,1,"Dev P.",86,90,92],L04:[1,1,"Kim L.",88,92,90],L05:[0,1,"Sam O.",84,88,90],L06:[1,1,"Lena T.",93,95,97],L07:[1,1,"Marco V.",89,91,94],L08:[1,0,"Ivy C.",85,90,92],L09:[1,1,"Theo B.",62,84,88],L10:[1,1,"Nia W.",90,92,95],L11:[1,1,null,87,91,90],L12:[1,1,"Ben H.",82,86,88]};
 const LAG={L01:5,L02:8,L03:10,L04:34,L05:12,L06:9,L07:7,L08:11,L09:45,L10:8,L11:12,L12:10},CAP={L09:40};
 const RECON="Reconciliation mismatch: 41 credit packs (312 credits) and 18 card-on-file tokens differ from Mindbody";
-const fresh=()=>({day:0,viewed:false,anyLive:false,fixed:false,approved:false,handoff:null,tpl:null,
+const fresh=()=>({intake:0,day:0,viewed:false,anyLive:false,fixed:false,approved:false,handoff:null,tpl:null,
  sc:{locations:12,legacy_contracts:"Mindbody · ends 2027-02-28",data_volume:"48,200 members · 6 yrs history",payments_hardware:null,staff_by_role:{coach:86,front_desk:31,manager:12},brand_standards:"Brand book v3",decision_maker:null},
  locs:L.map(([id,name,wave])=>({id,name,wave,status:wave?"pending":"configured",blocked:false,nudge:false,live:null,data:!wave,pay:!wave,champ:wave?null:"Ava R.",t:wave?{coach:0,front_desk:0,manager:0}:{coach:92,front_desk:95,manager:96},issue:null}))});
 let S=fresh(),P="onboarding";const loc=id=>S.locs.find(l=>l.id===id),empty=v=>v==null||(typeof v=="string"&&!v.trim());
@@ -204,7 +220,7 @@ const TOOLS=[
 {name:"go_live_location",stage:4,desc:"Cohort go-live. Server rejects any location failing a gate.",roles:O,destructive:1,in:{location_ids:"a"},ex:{location_ids:["L01"]},
  run:({location_ids=[]})=>{if(!location_ids.length)return{rpcErr:"location_ids must contain at least 1 item"};
   const R=location_ids.map(id=>{const l=loc(id);if(!l)return{id,status:"error",failing:["unknown"]};if(l.status=="live")return{id,status:"live",note:"already live"};
-   if(!l.wave&&!S.handoff)return{id,status:"blocked",failing:["handoff not completed"]};if(l.wave&&l.status!="configured")return{id,status:"blocked",failing:["not cloned from locked template"]};
+   if(!l.wave&&S.intake<4)return{id,status:"blocked",failing:["implementation sign-off pending"]};if(!l.wave&&!S.handoff)return{id,status:"blocked",failing:["handoff not completed"]};if(l.wave&&l.status!="configured")return{id,status:"blocked",failing:["not cloned from locked template"]};
    const f=gates(l);if(f.length){if(!l.blocked)l.blockedSince=S.day;l.blocked=true;return{id,status:"blocked",failing:f}}return{id,status:"go"}});
   R.filter(r=>r.status=="go").forEach(r=>{const l=loc(r.id);if(l.blocked)S.fixed=true;l.status="live";l.blocked=false;l.live=S.day;r.status="live";S.anyLive=true});
   const lv=R.filter(r=>r.status=="live").length,b=R.filter(r=>r.status!="live");const t=`${lv}/${R.length} live on day ${S.day}.`+(b.length?" Blocked: "+b.map(x=>`${x.id} (${x.failing.join(", ")})`).join("; "):"");return b.length?bad(t,{results:R}):ok(t,{results:R})}},
@@ -246,12 +262,12 @@ function render(){
  const nm=["Pilot · white-glove","Wave 1","Wave 2"];
  $("board").innerHTML=[0,1,2].map(w=>`<div class="wave"><h3>${nm[w]}</h3><div class="locs">`+S.locs.filter(l=>l.wave==w).map(l=>{const st=l.status=="live"?"live":l.blocked?(gates(l).length?"blocked":"ready"):l.status,pe=l.status=="pending",c=(t,v)=>`<span class="g ${pe?"na":v?"":"no"}">${t}</span>`;
   const low=DEV.find(r=>l.t[r]<TH&&!pe),mods=low?MODS[low].slice(Math.floor(l.t[low]/34)):[];
-  return`<div class="loc ${st}"><div class="nm"><span>${l.id}</span><span class="pill ${st}">${st==="ready"?"ready to retry":st}</span></div><div class="sub">${l.name}</div><div class="chips">${c("data",l.data)}${c("pay",l.pay)}${c("champion",!!l.champ)}</div>${pe?'<div class="sub">awaiting rollout wave</div>':DEV.map(r=>barH(r,l.t[r])).join("")}${l.issue&&!l.data?`<div class="mods">${l.issue}</div>`:""}${mods.length?`<div class="mods">${low.replace("_"," ")} still owes: ${mods.join(", ")}</div>`:""}</div>`}).join("")+`</div></div>`).join("");
+  return`<div class="loc ${st}" data-loc="${l.id}"><div class="nm"><span>${l.id}</span><span class="pill ${st}">${st==="ready"?"ready to retry":st}</span></div><div class="sub">${l.name}</div><div class="chips">${c("data",l.data)}${c("pay",l.pay)}${c("champion",!!l.champ)}</div>${pe?'<div class="sub">awaiting rollout wave</div>':DEV.map(r=>barH(r,l.t[r])).join("")}${l.issue&&!l.data?`<div class="mods">${l.issue}</div>`:""}${mods.length?`<div class="mods">${low.replace("_"," ")} still owes: ${mods.join(", ")}</div>`:""}</div>`}).join("")+`</div></div>`).join("");
  const m=metrics();
  const names={met:"Met",track:"In progress",risk:"At risk",miss:"Missed"};
  $("score").innerHTML=promises().map(p=>{
    const state=S.handoff?p.st:"pending";
-   return `<div class="sc"><span class="st ${state}">${names[state]||"Proposed"}</span><p>${p.text}</p><strong>${S.handoff?p.value:"—"}</strong></div>`;
+   return `<div class="sc"><span class="st ${state}">${names[state]||(S.approved?"Signed target":"Proposed")}</span><p>${p.text}</p><strong>${S.handoff?p.value:"—"}</strong></div>`;
  }).join("");
  const waiting=S.locs.filter(l=>l.status==="configured" && l.wave && gates(l).length);
  const ready=S.locs.filter(l=>l.blocked && !gates(l).length);
@@ -260,7 +276,7 @@ function render(){
  $("decisionLabel").textContent=decision[0];
  $("decisionTitle").textContent=decision[1];
  $("decisionBody").textContent=decision[2];
- renderExec();
+ renderIntake();renderExec();
 }
 function nextDecision(m,waiting,ready){
  const fields=missing();
@@ -276,7 +292,7 @@ function nextDecision(m,waiting,ready){
   return ["Owner · "+owner,issue,l.name+". "+action+(waiting.length>1?` ${waiting.length} studios have open checks.`:"")];
  }
  if(ready.length) return ["Owner · Onboarding lead","The fix is in. Confirm the launch.","All checks now pass at "+ready.map(l=>l.name).join(", ")+". Retry go-live and verify the studio changes to live."];
- if(!m.live) return ["Owner · Onboarding lead","Launch the Austin pilot.","Verify the pilot at South Congress before using its setup for the other eleven studios."];
+ if(S.intake===1)return ["Owner · Studio operations","Collect the kickoff inputs.","Schedules, staff, terminals and the member export each have an owner."]; if(S.intake===2)return ["Owner · Elena Ruiz, COO","Resolve the incomplete export.","Supply member credit balances by day 7 before implementation."]; if(S.intake===3)return ["Owner · Implementation lead","Build and test the pilot.","Verify balances, payments and the front-desk rehearsal against the accepted scope."]; if(!m.live) return ["Owner · Onboarding lead","Launch the Austin pilot.","Verify the pilot at South Congress before using its setup for the other eleven studios."];
  if(m.live<12) return ["Owner · Onboarding lead",m.live<6?"Release Wave 1 when the pilot is stable.":"Release Wave 2 when Wave 1 is stable.",`${m.live} of 12 studios are live. All sites in the prior wave must be live and at least 80% activated before the next wave opens.`];
  const buffer=m.mindbody_buffer_days;
  const weak=S.locs.filter(l=>adopt(l)<50);
@@ -300,55 +316,180 @@ function pulse(){const nl=S.locs.filter(l=>l.status=="live").length,cf=S.locs.fi
  else if(nl==12)b=`${m.mindbody_buffer_days} days between cutover and Mindbody expiry`;else if(S.handoff&&nl<12&&!bl.length)b=`${nl}/12 live`;
  return{n:"Pulse Pilates Co.",l:12,arr:144,o:"Jon K.",s,d:nl==12?-(S.day-m.last_live_day):75-S.day,c,stuck:bl.length?S.day-Math.min(...bl.map(l=>l.blockedSince??S.day)):0,b,ask:bl.length?"Onboarding to remediate and retry":""}}
 const accts=()=>[pulse(),...BASE],COL={green:"var(--live)",amber:"var(--amb)",red:"var(--blk)"};
-function renderExec(){const A=accts();
- $("pipe").innerHTML=STN.map((n,i)=>{const a=A.filter(x=>x.s==i).sort((x,y)=>(x.c=="red"?0:x.c=="amber"?1:2)-(y.c=="red"?0:y.c=="amber"?1:2)||x.d-y.d);
-  return`<div class="col"><h3>${n}<span>${a.length} · $${a.reduce((s,x)=>s+x.arr,0)}k</span></h3>`+(a.map(x=>`<div class="ac ${x.c}"><div class="nm"><span>${x.n}</span><span class="dd" style="color:${COL[x.c]}">${x.d>=0?x.d+"d to go-live":"live "+-x.d+"d"}</span></div><div class="sub">${x.l} studios · $${x.arr}k ARR · ${x.o}</div><div class="b">${x.stuck?`Stuck ${x.stuck}d · `:""}${x.b}</div></div>`).join("")||'<div class="sub" style="padding:6px">Nothing here</div>')+"</div>"}).join("");
- const inf=A.filter(x=>x.s<4),red=A.filter(x=>x.c=="red"),amb=A.filter(x=>x.c=="amber"),risk=[...red,...amb].reduce((s,x)=>s+x.arr,0),avg=Math.round(inf.reduce((s,x)=>s+x.d,0)/inf.length);
- $("wkLbl").textContent="Scenario date · "+portfolioDate()+"";
- $("k4").innerHTML=[[inf.length,"accounts in flight"],[inf.reduce((s,x)=>s+x.l,0)-(pulse().s<4?metrics().live:0),"studios awaiting go-live¹"],["$"+risk+"k","modeled ARR on flagged accounts ("+(red.length+amb.length)+" accounts)"],[avg+"d","avg days to go-live"]].map(([b,s])=>`<div><b>${b}</b><span>${s}</span></div>`).join("");
- const wl=[...red,...amb];
- $("worry").innerHTML=`<b>What to worry about</b><ul>${wl.map(x=>`<li><span class="sv" style="background:${COL[x.c]}"></span><b>${x.n}</b> (${x.d>=0?x.d+"d to go-live":"live"}, $${x.arr}k): ${x.b}${x.stuck?`, stuck ${x.stuck}d`:""}.${x.ask?` <i>Ask: ${x.ask}.</i>`:""}</li>`).join("")||"<li>Nothing flagged this week.</li>"}</ul>`;
- const lv=A.filter(x=>x.s>=3);
- $("wkr").innerHTML=`<b>This week</b><ul><li>${lv.length} accounts at or past ready-to-launch: ${lv.map(x=>x.n).join(", ")}.</li><li>Every go-live passed all four gates: data, payments, champion, training.</li><li>Pulse Pilates: ${S.locs.filter(l=>l.status=="live").length}/12 studios live, day ${S.day}.</li></ul><b>Decisions needed</b><ul><li>${red.length?`Review open requests for ${red.map(x=>x.n).join(" and ")}`:"None this week"}.</li><li>Approve extra onboarding capacity if wave starts for the two largest accounts overlap.</li></ul>`}
-function sumText(){const A=accts();return"Onboarding portfolio review · "+portfolioDate()+"\n"+A.filter(x=>x.c!="green").map(x=>`- ${x.n} (${x.d}d to go-live, $${x.arr}k): ${x.b}${x.ask?". Ask: "+x.ask:""}`).join("\n")}
-$("cp").onclick=async()=>{try{await navigator.clipboard.writeText(sumText());$("cp").textContent="Copied"}catch(e){$("cp").textContent="Copy failed"}setTimeout(()=>$("cp").textContent="Copy as text",1500)};
+// Companion accounts follow an illustrative dated schedule. Future events are only disclosed as forecasts.
+const plans=[
+ {unblock:40,launch:44,due:30,owner:"Sales sponsor + client COO",action:"Secure a replacement champion and a dated manager-training plan.",done:"Named replacement champion and signed manager-training plan."},
+ {unblock:51,launch:62,due:38,owner:"Ravi K. + signing sponsor",action:"Obtain a dated export commitment from the outgoing provider.",done:"Received and validated the missing export."},
+ {unblock:36,launch:43,due:35,owner:"Jon K. + hardware vendor",action:"Confirm shipment and reserve two installation slots.",done:"Received the readers and booked installation."},
+ {unblock:12,launch:68,due:7,owner:"Maya R. · Sales",action:"Confirm the economic buyer before scope sign-off.",done:"Confirmed decision-maker and obtained scope approval."},
+ {unblock:5,launch:60,due:5,owner:"Priya S. · Onboarding",action:"Hold the three-way handoff.",done:"Held the sponsor handoff and confirmed implementation scope."},
+ {unblock:11,launch:14,due:9,owner:"Jon K. + studio managers",action:"Complete and record both terminal tests.",done:"Verified payment tests at both remaining studios."},
+ {unblock:-2,launch:6,due:3,owner:"Priya S. · Onboarding",action:"Run final release checks.",done:"Recorded release acceptance."},
+ {unblock:-14,launch:-12,due:-14,owner:"Priya S. · Customer Success",action:"Review activation with the buyer.",done:"Completed acceptance and handed over to Customer Success."}
+];
+function companion(base,i){
+ const p=plans[i],live=S.day>=p.launch,resolved=S.day>=p.unblock;
+ const stage=live?4:!resolved?base.s:S.day>=p.launch-4?3:Math.max(2,base.s);
+ const risk=live?"green":!resolved?base.c:p.launch>base.d?"amber":"green";
+ return {...base,stage,risk,target:base.d,forecast:p.launch,owner:resolved?base.o:p.owner,
+  detail:live?"Stabilization and adoption":resolved?"Readiness verified; awaiting release":base.b,
+  action:live?"Review adoption with the buyer.":resolved?"Confirm the release slot with studio operations.":p.action,
+  due:resolved?p.launch:p.due,stuck:!resolved&&risk==="red"?base.stuck+S.day:0};
+}
+function pulseRow(){
+ const m=metrics(),held=S.locs.filter(l=>l.blocked&&gates(l).length),retry=S.locs.filter(l=>l.blocked&&!gates(l).length);
+ const decision=nextDecision(m,held,retry);const dataGap=S.intake===2;
+ const live=m.live===12,blocked=held.length>0||dataGap;
+ const phase=!S.handoff?1:S.intake<3?1:m.live===12?4:S.intake===4&&m.live===0?3:2;
+ const risk=live?"green":blocked?"red":retry.length?"amber":"green";
+ // Before a site is live, use the signed plan unless an unresolved dependency consumes all remaining buffer.
+ const nextDue=dataGap?7:held.length?Math.min(...held.map(l=>l.blockedSince+3)):S.day+2;
+ const forecast=live?m.last_live_day:Math.max(75,(blocked?Math.max(S.day,nextDue)+4:S.day+1));
+ return {n:"Pulse Pilates Co.",l:12,arr:144,o:"Jon K.",stage:phase,risk,target:75,forecast,owner:dataGap?"Elena Ruiz · Pulse COO":decision[0].replace("Owner · ",""),
+  detail:dataGap?"Credit balances missing from the export":held.length?held.length+" studio release checks outstanding":retry.length?retry.length+" studios ready for retry":m.live+"/12 studios live",
+  action:dataGap?"Supply corrected credit balances for intake validation.":decision[2],due:nextDue,stuck:held.length?S.day-Math.min(...held.map(l=>l.blockedSince)):dataGap?S.day-4:0};
+}
+function periodData(){
+ const rows=[pulseRow(),...BASE.map(companion)],start=S.day-period+1;
+ const events=[...historyLog],releases=S.locs.filter(l=>l.live!==null).map(l=>({day:l.live,count:1}));
+ BASE.forEach((a,i)=>{const p=plans[i];
+  events.push({day:p.unblock,account:a.n,what:p.done},{day:p.launch,account:a.n,what:"Completed chain cutover across "+a.l+" studios."});
+  releases.push({day:p.launch,count:a.l});
+ });
+ const inside=e=>e.day>=start&&e.day<=S.day;
+ const activity=events.filter(inside).sort((a,b)=>b.day-a.day||a.account.localeCompare(b.account));
+ const inFlight=rows.filter(a=>a.stage<4),late=a=>a.stage<4&&S.day>a.target,slip=a=>a.stage<4&&a.forecast>a.target;
+ const queue=inFlight.filter(a=>a.risk!=="green"||slip(a)||late(a)).sort((a,b)=>Number(late(b))-Number(late(a))||(b.forecast-b.target)-(a.forecast-a.target)||b.arr-a.arr);
+ return {rows,start,activity,inFlight,queue,slips:inFlight.filter(slip),overdue:inFlight.filter(late),
+  released:releases.filter(inside).reduce((n,e)=>n+e.count,0),chains:rows.filter(a=>a.stage===4&&inside({day:a.forecast})).length};
+}
+const money=k=>k>=1000?"$"+(k/1000).toFixed(2)+"m":"$"+k+"k";
+function dueLabel(day){return dt(day)+(day<S.day?" · "+(S.day-day)+"d overdue":day===S.day?" · today":"")}
+function timing(a){
+ if(a.stage===4)return "Live "+dt(a.forecast);
+ const delta=a.forecast-a.target;
+ if(S.day>a.target)return (S.day-a.target)+"d past commitment";
+ return delta>0?"Forecast "+delta+"d late":delta<0?Math.abs(delta)+"d buffer":"On target";
+}
+function renderExec(){
+ const d=periodData(),riskARR=d.queue.reduce((sum,a)=>sum+a.arr,0);
+ $("reportDate").textContent=dt(d.start)+" – "+portfolioDate()+" · 9 illustrative accounts";
+ const kpis=[[d.inFlight.length,"Accounts in flight",money(d.inFlight.reduce((s,a)=>s+a.arr,0))+" modeled ARR"],[money(riskARR),"ARR on flagged accounts",d.queue.length+" accounts need attention"],[d.slips.length,"Forecast to miss launch",d.overdue.length+" already past commitment"],[d.released,"Studios live in period",d.chains+" completed chain cutovers"]];
+ $("k4").innerHTML=kpis.map(([v,t,n])=>'<div><span>'+t+'</span><b>'+v+'</b><small>'+n+'</small></div>').join("");
+ $("queue").innerHTML=d.queue.length?d.queue.map(a=>'<article class="exc"><div>'+tag(a.risk==="red"?"miss":"risk",a.risk==="red"?"Blocked":"At risk")+'<h3>'+a.n+'</h3><p>'+money(a.arr)+' ARR · '+a.detail+'</p></div><div><small>Launch outlook</small><b>'+timing(a)+'</b><p>Promise '+dt(a.target)+' · forecast '+dt(a.forecast)+'</p></div><div><small>Next move · '+a.owner+'</small><b>'+a.action+'</b><p>Action due '+dueLabel(a.due)+(a.stuck?' · blocked '+a.stuck+'d':'')+'</p></div></article>').join(""):'<p class="empty">All modeled chains have cleared their launch exceptions.</p>';
+ const flow=[[d.activity.length,"Recorded delivery updates"],[d.released,"Studio launches"],[d.chains,"Chain cutovers"]];
+ $("flow").innerHTML=flow.map(([v,n])=>'<div><strong>'+v+'</strong><p>'+n+'</p></div>').join("");
+ $("activity").innerHTML=d.activity.length?d.activity.map(e=>'<div class="activity-line"><time>'+dt(e.day)+'</time><div><b>'+e.account+'</b><p>'+e.what+'</p></div></div>').join(""):'<p class="empty">No delivery events in this reporting window.</p>';
+ $("pipe").innerHTML=STN.map((name,i)=>{const group=d.rows.filter(a=>a.stage===i);return '<div class="col"><h3>'+name+'</h3><p>'+group.length+' accounts · '+money(group.reduce((sum,a)=>sum+a.arr,0))+'</p>'+group.map(a=>'<div class="ac '+a.risk+'"><b>'+a.n+'</b><p>'+money(a.arr)+' · '+timing(a)+'</p></div>').join("")+'</div>'}).join("");
+}
+$("cp").onclick=async()=>{
+ const d=periodData();
+ const lines=["Sales launch review | "+dt(d.start)+" – "+portfolioDate(),d.inFlight.length+" accounts in flight · "+d.slips.length+" forecast late · "+d.released+" studios launched","Decisions",...d.queue.map(a=>a.n+" | "+money(a.arr)+" | "+timing(a)+" | "+a.owner+" | "+a.action+" Due "+dt(a.due)),"Delivery",...d.activity.map(e=>dt(e.day)+" · "+e.account+" · "+e.what)];
+ try{await navigator.clipboard.writeText(lines.join("\n"));$("cp").textContent="Report copied"}catch{$("cp").textContent="Copy unavailable"}setTimeout(()=>$("cp").textContent="Copy report",1800);
+};
+
 function renderTools(){const e=$("tools");e.innerHTML="";TOOLS.forEach(t=>{const b=document.createElement("button");b.className="tool";b.setAttribute("aria-pressed",t.name==sel);b.innerHTML="<code class=mono></code><small></small>";b.firstChild.textContent=t.name+(t.destructive?" ⚠":"");b.lastChild.textContent=`Stage ${t.stage} · ${t.desc}`;b.onclick=()=>{sel=t.name;$("args").value=JSON.stringify(t.ex,null,2);renderTools()};e.appendChild(b)});$("sel").textContent=sel;$("tc").textContent=TOOLS.length}
-const SC=[["A 12-studio chain is about to sign. Reading the scoping sheet first.","scoping_get",{deal_id:"DEAL-2041"},"ae"],
-["Onboarding runs the scope gate.","scope_gate_evaluate",{deal_id:"DEAL-2041"},"onboarding"],
-["The AE tries to pass blank values to get it through.","scoping_update",{deal_id:"DEAL-2041",fields:{payments_hardware:"",decision_maker:""}},"ae"],
-["Blank values are rejected. Filling real ones.","scoping_update",TOOLS[1].ex,"ae"],
-["Re-running the gate.","scope_gate_evaluate",{deal_id:"DEAL-2041"},"onboarding"],
-["Signed. The sales-cycle Promise Log becomes the CS plan.","handoff_open",TOOLS[3].ex,"ae"],
-["Twelve days of pilot build.","sim_advance_time",{days:12},"onboarding"],
-["The AE tries to take the pilot live.","go_live_location",{location_ids:["L01"]},"ae"],
-["Only Onboarding holds the go-live scope.","go_live_location",{location_ids:["L01"]},"onboarding"],
-["Four days of stable pilot. Locking the template.","sim_advance_time",{days:4},"onboarding"],["","template_lock",{chain_id:"pulse-pilates",source_location:"L01"},"onboarding"],
-["Cloning wave 1 once the pilot has activated.","sim_advance_time",{days:3},"onboarding"],["","wave_clone",{chain_id:"pulse-pilates",wave:1},"onboarding"],
-["Cohort go-live for wave 1.","go_live_location",{location_ids:["L02","L03","L04","L05","L06"]},"onboarding"],
-["L05’s migration does not reconcile. Re-running it.","readiness_remediate",{location_id:"L05",action:"reconcile_data"},"onboarding"],["","go_live_location",{location_ids:["L05"]},"onboarding"],
-["Wave 2 is next. Trying to clone it now.","wave_clone",{chain_id:"pulse-pilates",wave:2},"onboarding"],
-["Wave 1 is not stable yet. Waiting two weeks.","sim_advance_time",{days:14},"onboarding"],["","wave_clone",{chain_id:"pulse-pilates",wave:2},"onboarding"],
-["Cohort go-live for wave 2. Expect blocks.","go_live_location",{location_ids:["L07","L08","L09","L10","L11","L12"]},"onboarding"],
-["L08 never ran a payment test.","readiness_remediate",{location_id:"L08",action:"payments_test"},"onboarding"],
-["L09 coaches are at 62%. Sending the short-video nudge.","readiness_remediate",{location_id:"L09",action:"training_nudge"},"onboarding"],
-["L11 has no champion.","readiness_remediate",{location_id:"L11",action:"assign_champion",value:"Carla D. (Studio manager)"},"onboarding"],
-["Waiting three days for L09 coaches to finish.","sim_advance_time",{days:3},"onboarding"],["","go_live_location",{location_ids:["L08","L09","L11"]},"onboarding"],
-["Fast-forwarding to day 90 for the scoreboard.","sim_advance_time",{days:52},"csm"],["Scoring the launch against the Promise Log.","metrics_snapshot",{chain_id:"pulse-pilates"},"csm"]];
-let step=0,timer=null;
-function next(){if(step>=SC.length){stop();return}const[n,t,a,r]=SC[step++];P=r;$("persona").value=r;callTool(t,a,n||null);if(step>=SC.length)stop()}
-function stop(){clearInterval(timer);timer=null;const d=step>=SC.length;$("play").textContent=d?"Replay walkthrough":step?"Resume walkthrough":"Run walkthrough";$("play").disabled=false;$("step").disabled=d}
-$("play").onclick=()=>{if(timer){stop();return}if(step>=SC.length)$("reset").click();timer=setInterval(next,1900);$("play").textContent="Pause";next()};
-$("step").onclick=()=>{if(timer)stop();next()};
-$("wk").onclick=()=>{P=$("persona").value;callTool("sim_advance_time",{days:7})};
-$("reset").onclick=()=>{clearInterval(timer);timer=null;S=fresh();step=0;rid=0;wire.innerHTML="";tr.innerHTML="";P="onboarding";boot()};
+const keyDeal={deal_id:"DEAL-2041"};
+const keyChain={chain_id:"pulse-pilates"};
+const historyLog=[];
+let chapter=0,playing=false,timeout=null,customized=false,period=7;
+const tabs=[["cmd","Account rollout"],["exe","Sales dashboard"]];
+const tablist=document.querySelector(".tabs");
+const tag=(a,b)=>'<span class="state '+a+'">'+b+'</span>';
+function chooseView(key){
+ for(const [view] of tabs){
+  const active=view===key,tab=$("t-"+view);
+  tab.setAttribute("aria-selected",String(active));tab.tabIndex=active?0:-1;
+  $("p-"+view).hidden=!active;
+ }
+}
+tabs.forEach(([key,label],i)=>{
+ const b=document.createElement("button");b.id="t-"+key;b.textContent=label;b.setAttribute("role","tab");b.setAttribute("aria-controls","p-"+key);
+ function open(){pause();chooseView(key);window.scrollTo({top:0,behavior:"instant"})}
+ b.onclick=open;
+ b.onkeydown=e=>{if(["ArrowLeft","ArrowRight","Home","End"].includes(e.key)){e.preventDefault();const j=e.key==="Home"?0:e.key==="End"?1:1-i;const next=$("t-"+tabs[j][0]);next.click();next.focus()}};
+ tablist.appendChild(b);
+});
+function invoke(name,args,role="onboarding"){
+ P=role;$("persona").value=P;
+ const r=rpc("tools/call",{name,arguments:args});say(r.content[0].text,r.isError?"r e":"r");return r;
+}
+function clock(day){if(day>S.day)invoke("sim_advance_time",{days:day-S.day})}
+function release(...ids){return invoke("go_live_location",{location_ids:ids})}
+function repair(id,action,value){invoke("readiness_remediate",{location_id:id,action,...(value?{value}:{})})}
+function clone(wave){invoke("wave_clone",{...keyChain,wave})}
+const scenes=[
+ {day:0,view:"cmd",target:"contract",label:"Signature",owner:"Account Executive",title:"The signature starts a 75-day clock.",text:"Pulse is moving 12 studios off Mindbody. Sales confirms the buyer, hardware and two measurable commitments. Onboarding inherits the deal with one day between the promised launch and contract expiry.",event:"Signed the 12-studio agreement and recorded the rollout deadline.",run(){invoke("scoping_update",TOOLS[1].ex,"ae");invoke("scope_gate_evaluate",keyDeal)}},
+ {day:2,view:"cmd",target:"intake",label:"Warm handoff",owner:"Account Executive → Onboarding",title:"The buyer meets the person who owns launch.",text:"At the kickoff, the AE introduces Jon K. to Elena Ruiz, Pulse’s COO. They review the sales promises and agree who will supply the export, schedules, staff roster and payment inventory.",event:"Held the three-way handoff and issued the intake checklist.",run(){invoke("handoff_open",TOOLS[3].ex,"ae");S.intake=1}},
+ {day:4,view:"cmd",target:"intake",label:"Missing inputs",owner:"Elena Ruiz · Pulse COO",title:"The export arrived. Member balances did not.",text:"The team can map schedules and staff. Starting migration without the credit balances could leave a paying member unable to book. The AE helps the COO reach the export owner for a corrected file by day 7.",event:"Received three intake items and requested the missing credit-balance file.",run(){S.intake=2}},
+ {day:7,view:"cmd",target:"build",label:"Scope accepted",owner:"Jon K. · Onboarding",title:"A usable data set unlocks implementation.",text:"The corrected export passes intake validation. Jon and Elena sign off the migration scope, the 12-studio wave plan and the pilot acceptance checks. The implementation team can now build against a known baseline.",event:"Accepted the corrected file and signed off the implementation scope.",run(){S.intake=3}},
+ {day:14,view:"cmd",target:"build",label:"Pilot acceptance",owner:"Implementation lead → studio champion",title:"Ava rehearses opening the front desk.",text:"The team loads the pilot, checks member balances and tests a charge and refund. Ava verifies check-in, packs and waitlists. Each role passes training, so Onboarding can make the release decision.",event:"Completed the pilot build and obtained studio acceptance.",run(){S.intake=4}},
+ {day:14,view:"cmd",target:"studios",label:"Pilot live",owner:"Onboarding lead",title:"Austin opens on Kenko.",text:"The first studio is live. Onboarding watches the pilot activate before releasing the template to five more studios. The other eleven remain behind their own release checks.",focus:["L01"],event:"Launched Austin South Congress as the pilot.",run(){release("L01")}},
+ {day:21,view:"cmd",target:"studios",label:"Wave 1 exception",owner:"Kenko migration lead",title:"Four studios launch. Houston Heights stays on hold.",text:"Houston’s reconciliation finds 41 credit packs and 18 saved-card tokens that differ from Mindbody. Other ready studios can open. The migration lead owns the discrepancy and Sales can explain the hold to the buyer.",focus:["L05"],event:"Launched four wave-one studios and held Houston for reconciliation.",run(){invoke("template_lock",{...keyChain,source_location:"L01"});clone(1);release("L02","L03","L04","L05","L06")}},
+ {day:21,view:"cmd",target:"studios",label:"Fix verified",owner:"Migration lead → Onboarding",title:"Balances match. Houston still needs release approval.",text:"The migration lead re-runs reconciliation and confirms packs, memberships and saved cards match. The studio moves to ready for retry. Onboarding still owns the go-live decision.",focus:["L05"],event:"Verified the Houston reconciliation and cleared the release check.",run(){repair("L05","reconcile_data")}},
+ {day:21,view:"cmd",target:"cutover",label:"Wave 1 live",owner:"Jon K. · Onboarding",title:"Six studios are live. The next wave waits.",text:"Houston passes its retry. The team holds Wave 2 until every Wave 1 site is live and at least 80% have activated. This gives the rollout team evidence the operating model works beyond the pilot.",event:"Released Houston and confirmed six studios live.",run(){release("L05")}},
+ {day:28,view:"cmd",target:"cutover",label:"Wave exit review",owner:"Onboarding lead + Sales AE",title:"A week after launch, the next wave stays on hold.",text:"All five Wave 1 studios are live, but none has yet reached its activation milestone. Jon keeps the next wave on its current plan and gives Sales a dated update for the buyer. Four of five must activate before Wave 2 opens.",event:"Reviewed Wave 1 activation and confirmed the next release checkpoint.",run(){}},
+ {day:35,view:"cmd",target:"studios",label:"Wave 2 exceptions",owner:"Onboarding + studio operators",title:"Three studios need three different interventions.",text:"RiNo needs a terminal test, Wash Park coaches are at 62%, and Scottsdale needs a local champion. Nine studios are now live. Each remaining site has a named next action.",focus:["L08","L09","L11"],event:"Launched three wave-two studios and assigned three release blockers.",run(){clone(2);release("L07","L08","L09","L10","L11","L12")}},
+ {day:35,view:"exe",target:"brief",label:"Portfolio outlook",owner:"SVP Sales",title:"Read the portfolio before escalating a single account.",text:"See how many accounts are still in flight, the annual contract value attached to flagged accounts and the launches forecast to miss. A blocked studio can still have room before its commitment. A projected miss requires a different conversation.",event:"Reviewed portfolio exposure and launch forecasts.",run(){}},
+ {day:35,view:"exe",target:"exceptions",label:"Sales forecast call",owner:"SVP Sales + delivery leads",title:"Which accounts need leadership help this week?",text:"Pulse has three local actions and time before its commitment. Compare that with accounts already beyond promise or forecast to slip. The decision queue shows who holds the next move and when to intervene.",event:"Reviewed the portfolio with Sales and assigned exception owners.",run(){}},
+ {day:35,view:"cmd",target:"studios",label:"Recovery in progress",owner:"Kenko payments + Pulse training lead",title:"Two checks clear. The coach cohort needs time.",text:"RiNo passes its charge and refund. Scottsdale names Carla as champion. Wash Park receives targeted coaching. Training must cross 80% before the final release.",focus:["L08","L09","L11"],event:"Verified payment tests, named a champion and assigned coach training.",run(){repair("L08","payments_test");repair("L11","assign_champion","Carla D.");repair("L09","training_nudge")}},
+ {day:38,view:"cmd",target:"cutover",label:"Chain fully live",owner:"Onboarding → Customer Success",title:"The twelfth studio opens on day 38.",text:"Wash Park coaches reach 83%. All three studios pass the retry. Pulse completes cutover 37 days ahead of the signed target and 38 days before Mindbody expires. Customer Success now owns adoption.",event:"Released the final three studios and handed adoption to Customer Success.",run(){release("L08","L09","L11")}},
+ {day:38,view:"exe",target:"movement",label:"Delivery report",owner:"Sales + Customer Success",title:"The weekly review shows what changed.",text:"Use the dated activity and release counts to see what the teams delivered. Switch to 14 days for a longer view. The work completed and the remaining commercial risks can be shared in the same report.",event:"Published the launch outcome for the weekly review.",run(){}},
+ {day:90,view:"cmd",target:"outcomes",label:"Buyer review",owner:"Customer Success + Elena Ruiz",title:"The buyer sees delivery against the signed promises.",text:"All twelve studios launched by day 38. Chain-wide adoption clears 50%, while Wash Park is still at 40%. The CSM agrees a local adoption plan with its champion and brings the result back to the buyer.",event:"Reviewed day-90 adoption and agreed a Wash Park follow-up.",run(){invoke("metrics_snapshot",keyChain,"csm")}}
+];
+function renderIntake(){
+ const n=S.intake,assets=[
+ ["Schedules & class inventory","Studio operations",n>=2],
+ ["Staff roster by role","Studio champions",n>=2],
+ ["Terminal inventory","Pulse finance",n>=2],
+ ["Members, packs & balances","Mindbody export owner",n>=3]];
+ $("people").textContent=n?"Sales AE  →  Jon K., Onboarding lead  ↔  Elena Ruiz, Pulse COO":"Signing sponsor: Elena Ruiz, COO · Handoff owner: Sales AE";
+ $("inputs").innerHTML=assets.map(([name,owner,ok],i)=>'<div>'+tag(ok?"met":n===2&&i===3?"miss":"quiet",ok?"Accepted":n===2&&i===3?"Incomplete":n?"Requested":"At kickoff")+'<h3>'+name+'</h3><p>'+owner+(n===2&&i===3?' · corrected file due '+dt(7):'')+'</p></div>').join("");
+ const work=[["Data & balances","Validate balances and import pilot records."],["Payments","Verify a terminal charge and refund."],["Studio workflows","Rehearse check-in, waitlists and credits."],["Release approval","Confirm role training and champion sign-off."]];
+ $("workbench").innerHTML=work.map(([a,b])=>'<div>'+tag(n>=4?"met":n===3?"track":"quiet",n>=4?"Accepted":n===3?"Scoped":"Awaiting scope")+'<h3>'+a+'</h3><p>'+b+'</p></div>').join("");
+ const ids=scenes[chapter].focus||[];
+ $("waveDetail").innerHTML=ids.map(id=>{const l=loc(id);const status=l.status==="live"?"Live":!gates(l).length?"Ready to retry":"Held";
+ const action=l.status==="live"?"Monitor activation":!gates(l).length?"Onboarding · confirm release":!l.data?"Migration lead · reconcile balances":!l.pay?"Payments lead · test & refund":!l.champ?"Operator · name a champion":"Training lead · coach completion "+l.t.coach+"%";
+ return '<div>'+tag(status==="Live"?"met":status==="Held"?"miss":"track",status)+'<b>'+l.name+'</b><span>'+action+'</span></div>'}).join("");
+}
+function updatePlayer(){
+ const scene=scenes[chapter];$("chapterCount").textContent="Chapter "+(chapter+1)+" / "+scenes.length;
+ $("chapterName").textContent=scene.label;$("progressFill").style.width=(chapter+1)/scenes.length*100+"%";
+ $("play").textContent=playing?"Pause":chapter===scenes.length-1?"Replay walkthrough":chapter===0?"Start walkthrough":"Resume";
+ $("step").disabled=chapter===scenes.length-1;
+}
+function pause(){playing=false;clearTimeout(timeout);updatePlayer()}
+function schedule(){clearTimeout(timeout);if(playing)timeout=setTimeout(()=>advance(),Number($("pace").value))}
+function showScene(scroll){
+ const scene=scenes[chapter];chooseView(scene.view);
+ const target=$(scene.target),note=$("storyNote");
+ document.querySelector(".in-focus")?.classList.remove("in-focus");
+ target.before(note);target.classList.add("in-focus");
+ $("noteOwner").textContent="Day "+S.day+" · "+scene.owner;$("noteTitle").textContent=scene.title;$("noteText").textContent=scene.text;
+ updatePlayer();if(scroll)requestAnimationFrame(()=>note.scrollIntoView({block:"start",behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"instant":"smooth"}));
+}
+function execute(){
+ const scene=scenes[chapter];clock(scene.day);scene.run();
+ historyLog.push({day:S.day,account:"Pulse Pilates Co.",what:scene.event});render();
+}
+function restart(scroll=true){
+ pause();S=fresh();rid=0;chapter=0;customized=false;historyLog.length=0;wire.replaceChildren();tr.replaceChildren();P="onboarding";
+ rpc("initialize",{protocolVersion:"2025-06-18",capabilities:{}});rpc("tools/list",{});rpc("resources/list",{});
+ sel=TOOLS[0].name;$("args").value=JSON.stringify(TOOLS[0].ex,null,2);renderTools();execute();showScene(scroll);
+}
+function advance(){
+ if(chapter>=scenes.length-1)return pause();
+ if(customized){const target=chapter;restart(false);while(chapter<target){chapter++;execute()}}
+ chapter++;execute();if(chapter===scenes.length-1)pause();showScene(true);schedule();
+}
+$("play").onclick=()=>{if(playing)return pause();if(chapter===scenes.length-1)restart(false);playing=true;showScene(true);schedule()};
+$("reset").onclick=()=>restart();$("step").onclick=()=>{pause();advance()};$("pace").onchange=schedule;
+$("window").onchange=()=>{period=Number($("window").value);renderExec()};
 $("persona").onchange=e=>{P=e.target.value};
-$("call").onclick=()=>{let a;try{a=JSON.parse($("args").value||"{}")}catch(e){say("Invalid JSON: "+e.message,"r e");return}P=$("persona").value;callTool(sel,a)};
-const TABS=[["cmd","Account rollout"],["exe","Portfolio review"]],tl=document.querySelector(".tabs");
-TABS.forEach(([k,n],i)=>{const b=document.createElement("button");b.id="t-"+k;b.role="tab";b.textContent=n;b.setAttribute("aria-controls","p-"+k);b.setAttribute("aria-selected",!i);b.tabIndex=i?-1:0;b.onclick=()=>pick(i);tl.appendChild(b)});
-function pick(i){[...tl.children].forEach((b,j)=>{b.setAttribute("aria-selected",i==j);b.tabIndex=i==j?0:-1;$("p-"+TABS[j][0]).hidden=i!=j});tl.children[i].focus()}
-tl.onkeydown=e=>{const c=[...tl.children],i=c.indexOf(document.activeElement);if(e.key=="ArrowRight")pick((i+1)%TABS.length);if(e.key=="ArrowLeft")pick((i+TABS.length-1)%TABS.length)};
-function boot(){P="onboarding";$("persona").value=P;rpc("initialize",{protocolVersion:"2025-06-18",clientInfo:{name:"emulator-host",version:"2.0"},capabilities:{}});frame("note",{method:"notifications/initialized"});rpc("tools/list",{});rpc("resources/list",{});
- sel=TOOLS[0].name;$("args").value=JSON.stringify(TOOLS[0].ex,null,2);$("play").disabled=false;$("step").disabled=false;stop();renderTools();render();
- say("Connected to chain-launch. Replay the scenario, step through it, change persona, or call any tool by hand. This prototype runs locally in your browser.")}
-boot();
+function manual(n,a){pause();customized=true;P=$("persona").value;callTool(n,a)}
+$("wk").onclick=()=>manual("sim_advance_time",{days:7});
+$("call").onclick=()=>{let a;try{a=JSON.parse($("args").value||"{}")}catch(e){say("Invalid JSON: "+e.message,"r e");return}manual(sel,a)};
+document.addEventListener("visibilitychange",()=>{if(document.hidden)clearTimeout(timeout);else schedule()});
+restart(false);
+
 </script></body></html>
