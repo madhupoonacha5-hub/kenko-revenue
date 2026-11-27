@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pulse Pilates Co. | Kenko revenue review</title>
+<style>
+:root{--bg:#eef1f6;--card:#fff;--ink:#0f1b2d;--mut:#5d6b80;--line:#dbe1ea;--nav:#0f1b2d;--live:#0d7c5a;--livs:#e1f4ec;--blk:#c0262d;--blks:#fdeaea;--amb:#a8680a;--ambs:#fcf1dc;--blue:#2347c5;--blues:#e6ecfd;--code:#0b1220}
+:root[data-theme=dark]{--bg:#0b1220;--card:#131d30;--ink:#e8edf6;--mut:#93a1b8;--line:#243350;--nav:#060b15;--livs:#0f3326;--blks:#3a1518;--ambs:#3a2a0c;--blues:#1b2a5c;--live:#3ecf9b;--blk:#ff7b80;--amb:#f0b25a;--blue:#8ea8ff}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0b1220;--card:#131d30;--ink:#e8edf6;--mut:#93a1b8;--line:#243350;--nav:#060b15;--livs:#0f3326;--blks:#3a1518;--ambs:#3a2a0c;--blues:#1b2a5c;--live:#3ecf9b;--blk:#ff7b80;--amb:#f0b25a;--blue:#8ea8ff}}
+*{box-sizing:border-box}
+:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.45 "Instrument Sans",system-ui,sans-serif}
+.mono{font-family:"IBM Plex Mono",ui-monospace,monospace}
+header{background:var(--nav);color:#e8edf6;padding:16px 24px;display:flex;flex-wrap:wrap;gap:14px 24px;align-items:center;justify-content:space-between}
+header h1{margin:0;font-size:20px;letter-spacing:-.02em}header p{margin:2px 0 0;color:#9fb0cb;font-size:13px}
+.hr{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+select,.tabs button,.btn{font:inherit;font-size:13px}
+select{background:#16233b;color:#e8edf6;border:1px solid #2c3d5e;border-radius:8px;padding:7px 10px}
+.tabs{display:flex;gap:2px;background:#16233b;padding:3px;border-radius:9px}
+.tabs button{border:0;background:transparent;color:#9fb0cb;padding:6px 14px;border-radius:7px;cursor:pointer}
+.tabs button[aria-selected=true]{background:#e8edf6;color:#0f1b2d;font-weight:600}
+main{padding:18px 24px 28px;display:flex;flex-direction:column;gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;min-width:0}
+.card>h2{margin:0;font-size:13px;font-weight:600;padding:11px 14px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:8px;align-items:center}
+.pad{padding:12px 14px}
+.stages{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
+.stage{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:9px 12px;font-size:12px;color:var(--mut)}
+.stage b{display:block;color:var(--ink);font-size:13px}
+.stage.done{border-color:var(--live);background:var(--livs)}.stage.done span{color:var(--live);font-weight:600}
+.runway{position:relative;height:74px;margin:6px 8px 2px}
+.runway .track{position:absolute;left:0;right:0;top:38px;height:6px;border-radius:3px;background:var(--line)}
+.fill{position:absolute;left:0;top:0;bottom:0;border-radius:3px;background:var(--blue);transition:width .5s}
+.cliff{position:absolute;top:8px;bottom:0;width:0;border-left:2px dashed var(--blk)}
+.cliff span{position:absolute;top:-2px;left:6px;font-size:11px;color:var(--blk);white-space:nowrap;font-weight:600}
+.dot{position:absolute;top:35px;width:12px;height:12px;margin-left:-6px;border-radius:50%;background:var(--live);border:2px solid var(--card)}
+.dot.p{background:var(--blue)}
+.ax{display:flex;justify-content:space-between;font-size:11px;color:var(--mut);margin:0 8px}
+.cols{display:grid;grid-template-columns:1.7fr 1fr;gap:14px;align-items:start}
+.wave h3{margin:0 0 8px;font-size:12px;color:var(--mut);font-weight:600}
+.locs{display:grid;grid-template-columns:repeat(auto-fill,minmax(176px,1fr));gap:8px;margin-bottom:12px}
+.loc{border:1px solid var(--line);border-radius:9px;padding:8px 10px;font-size:12px}
+.loc.blocked{border-color:var(--blk);background:var(--blks)}.loc.live{border-color:var(--live)}
+.nm{display:flex;justify-content:space-between;font-weight:600;gap:4px}.sub{color:var(--mut);font-size:11px}
+.pill{font-size:10.5px;padding:1px 7px;border-radius:99px;background:var(--line);color:var(--mut);font-weight:600}
+.pill.live{background:var(--livs);color:var(--live)}.pill.blocked{background:var(--blks);color:var(--blk)}.pill.configured{background:var(--ambs);color:var(--amb)}
+.chips{display:flex;gap:4px;margin:6px 0 4px;flex-wrap:wrap}
+.g{font-size:10.5px;padding:0 6px;border-radius:4px;border:1px solid var(--live);color:var(--live)}.g.no{border-color:var(--blk);color:var(--blk)}.g.na{border-color:var(--line);color:var(--mut)}
+.bar{display:grid;grid-template-columns:54px 1fr 30px;gap:6px;align-items:center;font-size:10.5px;color:var(--mut);margin-top:3px}
+.bt{position:relative;height:5px;background:var(--line);border-radius:3px}.bt i{position:absolute;left:0;top:0;bottom:0;border-radius:3px;background:var(--live)}.bt i.lo{background:var(--blk)}
+.bt:after{content:"";position:absolute;left:80%;top:-2px;bottom:-2px;border-left:1px solid var(--ink);opacity:.5}
+.mods{font-size:10.5px;color:var(--blk);margin-top:4px}
+.sc{padding:12px 14px;border-bottom:1px solid var(--line)}.sc:last-child{border:0}
+.sc .t{display:flex;justify-content:space-between;gap:8px;font-weight:600}.sc .big{font-size:26px;letter-spacing:-.03em;font-weight:700}
+.sc .sm{color:var(--mut);font-size:12px}
+.st{font-size:11px;font-weight:700;padding:1px 8px;border-radius:99px}.st.met{background:var(--livs);color:var(--live)}.st.track{background:var(--blues);color:var(--blue)}.st.risk{background:var(--ambs);color:var(--amb)}.st.miss{background:var(--blks);color:var(--blk)}
+.meter{height:8px;background:var(--line);border-radius:4px;margin:8px 0 4px;position:relative}.meter i{position:absolute;inset:0 auto 0 0;border-radius:4px;background:var(--blue);transition:width .5s}.meter b{position:absolute;top:-3px;bottom:-3px;border-left:2px solid var(--ink)}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.btn{border:1px solid var(--ink);background:var(--ink);color:var(--card);border-radius:8px;padding:7px 13px;cursor:pointer;font-weight:600}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--line)}.btn:disabled{opacity:.45;cursor:not-allowed}
+:is(.btn,select,.tool,.tabs button):focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.tr{max-height:260px;overflow:auto;padding:10px 14px;display:flex;flex-direction:column;gap:5px;font-size:12.5px}
+.tr .a:before{content:"Agent ";font-weight:700;color:var(--blue)}.tr .r{color:var(--mut);border-left:2px solid var(--line);padding-left:8px}.tr .r.e{color:var(--blk);border-color:var(--blk)}
+.grid3{display:grid;grid-template-columns:270px 1fr 360px;gap:14px;align-items:start}
+.tool{display:block;width:100%;text-align:left;border:0;border-bottom:1px solid var(--line);background:transparent;color:var(--ink);padding:8px 12px;cursor:pointer;font:inherit}
+.tool[aria-pressed=true]{background:var(--blues)}.tool code{font-size:12px;font-weight:600}.tool small{display:block;color:var(--mut);font-size:11.5px}
+textarea{width:100%;min-height:120px;font:12px "IBM Plex Mono",monospace;border:1px solid var(--line);border-radius:8px;padding:8px;background:var(--bg);color:var(--ink)}
+.wire{max-height:620px;overflow:auto;padding:6px;background:var(--code);border-radius:0 0 12px 12px;display:flex;flex-direction:column;gap:6px}
+.fr{color:#d7dae0;font-size:11.5px;border-radius:6px;padding:6px 8px;background:#171d2b}.fr .d{font-weight:600;color:#7dd3c8}.fr.res .d{color:#f0c27a}.fr.err .d{color:#f59a9a}
+.fr pre{margin:4px 0 0;white-space:pre-wrap;word-break:break-word;max-height:170px;overflow:auto;color:#aeb4be}
+.path{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.path ul,.card ul{margin:6px 0 0;padding-left:18px;color:var(--mut)}
+table{width:100%;border-collapse:collapse;font-size:12.5px}th,td{text-align:left;padding:7px 10px;border-bottom:1px solid var(--line);vertical-align:top}th{color:var(--mut);font-weight:600}
+.pipe{display:grid;grid-template-columns:repeat(5,minmax(190px,1fr));gap:10px;overflow-x:auto}
+.col{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:8px;min-width:0}
+.col h3{margin:2px 4px 8px;font-size:12px;display:flex;justify-content:space-between;gap:6px}.col h3 span{color:var(--mut);font-weight:500}
+.ac{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--live);border-radius:9px;padding:8px 10px;margin-bottom:8px;font-size:12px}
+.ac.amber{border-left-color:var(--amb)}.ac.red{border-left-color:var(--blk);background:var(--blks)}
+.ac .b{margin-top:5px;color:var(--mut)}.ac.red .b{color:var(--blk);font-weight:600}.ac.amber .b{color:var(--amb)}
+.dd{font-weight:700;font-size:11px}.legend{display:flex;gap:14px;font-size:12px;color:var(--mut);flex-wrap:wrap}.legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+.k4{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.k4 div{border:1px solid var(--line);border-radius:10px;padding:10px 12px}.k4 b{display:block;font-size:24px;letter-spacing:-.03em}.k4 span{font-size:12px;color:var(--mut)}
+.wk{display:grid;grid-template-columns:1.4fr 1fr;gap:14px}.wk ul{margin:6px 0 0;padding-left:18px}.wk li{margin-bottom:6px}
+.sv{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px}
+@media(max-width:1100px){.wk,.k4{grid-template-columns:1fr 1fr}.wk{grid-template-columns:1fr}}
+[hidden]{display:none!important}
+@media(max-width:1100px){.cols,.grid3,.path{grid-template-columns:1fr}.stages{grid-template-columns:repeat(2,1fr)}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+:root{--bg:#f5f5f0;--nav:#193d35;--line:#d9dfd7;--ink:#1c312a;--mut:#51635d;--blue:#226853;--blues:#e1f1e9}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#12221d;--nav:#112a22;--line:#354b42;--ink:#e8eee9;--mut:#aec2b8;--card:#192e25;--blue:#9ed2b7;--blues:#243e32}}
+body{font-family:"Instrument Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+header{padding:12px max(20px,calc((100vw - 1376px)/2));background:var(--card);border-bottom:1px solid var(--line);color:var(--ink)}
+.brand{display:flex;gap:10px;align-items:center}.brand strong{font-size:19px;letter-spacing:-.045em}.brand>span:last-child{border-left:1px solid var(--line);padding-left:12px;color:var(--mut);font-size:13px}
+.brand-mark{display:grid;place-items:center;background:#264d40;color:#e1efb4;width:30px;height:30px;border-radius:9px;font:italic 700 21px Georgia,serif}
+.tabs{background:var(--bg);border:1px solid var(--line)}.tabs button{color:var(--mut)}.tabs button[aria-selected=true]{background:var(--card);color:var(--ink);box-shadow:0 1px 3px #142a201a}
+main{max-width:1424px;margin:auto;padding:20px 24px 34px}
+#p-cmd{display:grid;gap:14px}.hero{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:32px;align-items:center;background:#193f34;color:#fff;border-radius:18px;padding:26px 30px}
+.eyebrow{margin:0 0 6px;text-transform:uppercase;letter-spacing:.12em;font-weight:650;font-size:10px;color:#c8dfa4}
+.hero h1{font:500 clamp(33px,3.5vw,54px)/1.05 Georgia,serif;letter-spacing:-.045em;margin:4px 0 8px}.deal-line{margin:0;color:#e1ebe3;font-size:14px}.deal-line span{color:#a1b69e;margin:0 4px}
+.controls{margin-top:17px}.hero .btn{color:#19382c;background:#d9edab;border-color:#d9edab}.hero .btn.ghost{color:#e6efe8;border-color:#739082;background:transparent}
+.decision{border-left:1px solid #5d7969;padding:7px 0 7px 24px}.decision h2{font-family:Georgia,serif;font-size:clamp(21px,2vw,32px);font-weight:500;line-height:1.14;margin:6px 0 9px}.decision p:last-child{margin:0;color:#dce8dd;max-width:60ch;font-size:14px}
+.overview{display:grid;grid-template-columns:1.28fr 1fr;gap:14px}.card>h2{font-size:15px;padding:12px 16px}.card h2 a{font-size:12px;color:var(--blue);text-decoration:none}.card a:hover{text-decoration:underline}
+.outcomes{display:grid;grid-template-columns:1fr 1fr}.outcomes .sc{padding:13px 16px;border:0}.outcomes .sc+.sc{border-left:1px solid var(--line)}.outcomes p{margin:6px 0 2px;font-size:13px;color:var(--mut)}.outcomes strong,.threshold strong{font-size:25px;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+.st.pending{background:var(--bg);color:var(--mut)}.threshold small{font-size:14px;letter-spacing:0}.threshold .pad{padding:9px 16px 12px}.threshold p,.road p{color:var(--mut);font-size:13px;margin:3px 0 6px}.gate-count{color:var(--blue);font-weight:650;font-size:12px}.road-items{display:grid;grid-template-columns:repeat(3,1fr)}.road-items>div{padding:10px 16px}.road-items>div+div{border-left:1px solid var(--line)}.road-items b{font-size:15px}.road-items small{font-size:11px;color:var(--mut);font-weight:500;margin-left:8px}
+.runway-card .pad{padding:1px 16px 12px}.runway{height:55px}.cliff span{white-space:normal;width:122px;line-height:1.1}
+.card h2{flex-wrap:wrap}.pill.ready{color:var(--blue);background:var(--blues)}.tech summary,.log summary{padding:15px;font-weight:650;cursor:pointer}.tech>summary span{font-size:12px;color:var(--mut);font-weight:400;margin-left:10px}.tech[open]{padding-bottom:12px}.tech .grid3,.tech .log{margin:10px 12px}.dev-controls{color:var(--mut)}.dev-controls p{margin-bottom:0}.grid3{grid-template-columns:minmax(170px,.8fr) minmax(200px,1fr) minmax(210px,1.2fr)}
+@media(max-width:830px){.hero{gap:18px;padding:20px}.overview{grid-template-columns:1fr 1fr}.grid3{grid-template-columns:1fr}.stages{grid-template-columns:repeat(auto-fit,minmax(130px,1fr))}.cliff span{left:auto;right:5px;text-align:right}}
+@media(max-width:640px){header{padding:10px 14px;gap:9px}.tabs button{padding:6px 9px}main{padding:12px}.hero,.overview,.road-items{grid-template-columns:1fr}.hero{gap:16px}.decision{border:0;border-top:1px solid #5d7969;padding:13px 0 0}.road-items>div+div{border:0;border-top:1px solid var(--line)}.tech>summary span{display:block;margin-left:18px}.k4{grid-template-columns:1fr 1fr}.stage{padding:8px}.runway-card h2 .sub{width:100%}.card h2 .legend{font-size:11px}.stages{gap:5px}.wire{max-width:100%}}
+
+</style></head><body>
+<header>
+ <div class="brand"><span class="brand-mark" aria-hidden="true">K</span><strong>Kenko</strong><span>Revenue review</span></div>
+ <div class="tabs" role="tablist" aria-label="Revenue views"></div>
+</header>
+<main>
+<section id="p-cmd" role="tabpanel" aria-labelledby="t-cmd">
+ <div class="hero">
+  <div><p class="eyebrow">Enterprise rollout · Illustrative account</p><h1>Pulse Pilates Co.</h1>
+   <p class="deal-line">12 studios <span>·</span> $144k modeled ARR <span>·</span> Mindbody to Kenko</p>
+   <div class="row controls"><button class="btn" id="play">Run walkthrough</button><button class="btn ghost" id="step">Next step</button><button class="btn ghost" id="reset">Reset</button></div>
+  </div>
+  <aside class="decision"><p class="eyebrow" id="decisionLabel">Next decision</p><h2 id="decisionTitle"></h2><p id="decisionBody"></p></aside>
+ </div>
+ <div class="overview">
+  <section class="card"><h2>Promised vs. Delivered</h2><div class="outcomes" id="score"></div></section>
+  <section class="card threshold"><h2>Rollout board <a href="#boardTitle">View studios ↓</a></h2><div class="pad"><strong>≥ 80% <small>training in every role</small></strong><p>Coaches, front desk and managers each need to clear the threshold. Data, payments and a named studio champion must also pass.</p><div class="gate-count" id="gateCount"></div></div></section>
+ </div>
+ <section class="card road"><h2>Crawl / Walk / Run</h2><div class="road-items">
+ <div><b>Crawl <small>Weeks 1–4</small></b><p>Sales and Onboarding agree what the studio bought before signature.</p></div>
+ <div><b>Walk <small>Months 2–3</small></b><p>Launch the pilot. Release each wave once the prior wave is live and at least 80% activated.</p></div>
+ <div><b>Run <small>At scale</small></b><p>Automate repeatable checks. Keep an owner for each exception and review outcomes with the buyer.</p></div>
+ </div></section>
+ <section class="card runway-card"><h2>Mindbody-to-Kenko Rollout Runway · 12 Studios <span class="sub" id="dayLbl"></span></h2>
+  <div class="pad"><div class="runway" id="runway"></div><div class="ax"><span>Signature target · 14 Dec</span><span>Day 100</span></div></div></section>
+ <div class="stages" id="stages"></div>
+ <section class="card"><h2 id="boardTitle" tabindex="-1">Studio rollout board <span class="sub">Pilot → Wave 1 → Wave 2</span></h2><div class="pad" id="board"></div></section>
+</section>
+<section id="p-exe" role="tabpanel" aria-labelledby="t-exe" hidden>
+ <div class="card"><h2>Onboarding pipeline · all chain accounts <span class="legend"><span><i style="background:var(--live)"></i>On track</span><span><i style="background:var(--amb)"></i>At risk</span><span><i style="background:var(--blk)"></i>Stuck or blocked</span></span></h2><div class="pad"><div class="pipe" id="pipe"></div><p class="sub" style="margin:10px 0 0">Pulse Pilates is the live emulator account and updates as you run the scenario. Other accounts are fixed examples. ¹ For those accounts, the model counts every studio on an in-flight account as awaiting launch. Flagged ARR is contract value exposed to rollout risk.</p></div></div>
+ <div class="card" style="margin-top:14px"><h2>Weekly onboarding summary <span class="row"><span class="sub" id="wkLbl"></span><button class="btn ghost" id="cp">Copy as text</button></span></h2><div class="pad"><div class="k4" id="k4"></div><div class="wk" style="margin-top:14px"><div id="worry"></div><div id="wkr"></div></div></div></div>
+</section>
+<details class="tech card" id="tech"><summary>Technical appendix <span>Simulation controls, protocol and implementation</span></summary>
+ <div class="pad dev-controls"><label for="persona">Test as</label> <select id="persona"><option value="ae">Account Executive</option><option value="onboarding" selected>Onboarding lead</option><option value="csm">CSM</option></select> <button class="btn ghost" id="wk">Advance 7 days</button>
+ <p>Local simulation with sample data. Tool calls, permissions and customer actions are modeled in this file.</p></div>
+ <div class="grid3">
+  <div class="card"><h2>Tools <span class="mono" id="tc"></span></h2><div id="tools"></div>
+   <div class="pad"><label for="args" class="sub">Arguments for <code class="mono" id="sel"></code></label><textarea id="args" spellcheck="false"></textarea><button class="btn" id="call" style="margin-top:8px">tools/call</button></div></div>
+  <div class="card"><h2>Reading the wire</h2><div class="pad"><ul><li>Business failures return <code class="mono">isError: true</code> inside a normal result.</li><li>Bad arguments or unknown tools return JSON-RPC <code class="mono">-32602</code>.</li><li>Each tool declares <code class="mono">inputSchema</code>, <code class="mono">outputSchema</code> and hints (<code class="mono">readOnlyHint</code>, <code class="mono">destructiveHint</code>).</li><li>Hints are advisory. Real enforcement is the role scope check and the gate logic, and in production the platform API must re-check both.</li><li>Try as AE: <code class="mono">go_live_location</code>. Try <code class="mono">scoping_update</code> with <code class="mono">""</code> values.</li></ul></div></div>
+  <div class="card"><h2>JSON-RPC wire <span class="mono sub">Streamable HTTP · 2025-06-18</span></h2><div class="wire mono" id="wire"></div></div>
+ </div>
+<details class="card log"><summary>Scenario transcript</summary><div class="tr" id="tr"></div></details> <div class="card" style="margin-top:14px"><h2>Where each rule must live</h2><div class="pad" style="overflow:auto"><table><thead><tr><th>Stage</th><th>Tools</th><th>Rule</th><th>Enforced at</th></tr></thead><tbody>
+ <tr><td>1 Scope gate</td><td class="mono">scoping_*, scope_gate_evaluate</td><td>No chain deal closes without non-empty scope and sign-off</td><td>CRM stage transition</td></tr>
+ <tr><td>2 Handoff</td><td class="mono">handoff_open</td><td>Approved scope only; Promise Log is append-only</td><td>CRM</td></tr>
+ <tr><td>3 Pilot and waves</td><td class="mono">template_lock, wave_clone</td><td>Clone only from locked template, and only after the prior wave is stable</td><td>Platform API</td></tr>
+ <tr><td>4 Readiness</td><td class="mono">readiness_*, go_live_location</td><td>Data reconciled, payments tested, champion named, every role ≥ 80%</td><td>Platform API</td></tr>
+ <tr><td>5 Day 1–90</td><td class="mono">metrics_snapshot</td><td>Read-only; scored against the Promise Log</td><td>Warehouse</td></tr></tbody></table>
+ <p class="sub">An MCP server only adds a consistent client. A gate that lives only in the MCP layer can be bypassed by any other client, so the system of record has to reject bad calls itself.</p></div></div>
+</details>
+</main>
+<script>
+const MB=76,TH=80,DEV=["coach","front_desk","manager"],MODS={coach:["Class check-in (8m)","Waitlist and late cancel (6m)","Packs and credits (9m)"],front_desk:["Member lookup (7m)","Freezes and refunds (8m)","Card on file (6m)"],manager:["Reports (9m)","Payroll and commissions (9m)","Waitlist rules (6m)"]};
+const L=[["L01","Austin · South Congress",0],["L02","Austin · Domain",1],["L03","Dallas · Uptown",1],["L04","Dallas · Bishop Arts",1],["L05","Houston · Heights",1],["L06","Houston · Montrose",1],["L07","San Antonio · Pearl",2],["L08","Denver · RiNo",2],["L09","Denver · Wash Park",2],["L10","Phoenix · Arcadia",2],["L11","Scottsdale · Old Town",2],["L12","Nashville · 12 South",2]];
+const CL={L02:[1,1,"Rosa M.",91,94,96],L03:[1,1,"Dev P.",86,90,92],L04:[1,1,"Kim L.",88,92,90],L05:[0,1,"Sam O.",84,88,90],L06:[1,1,"Lena T.",93,95,97],L07:[1,1,"Marco V.",89,91,94],L08:[1,0,"Ivy C.",85,90,92],L09:[1,1,"Theo B.",62,84,88],L10:[1,1,"Nia W.",90,92,95],L11:[1,1,null,87,91,90],L12:[1,1,"Ben H.",82,86,88]};
+const LAG={L01:5,L02:8,L03:10,L04:34,L05:12,L06:9,L07:7,L08:11,L09:45,L10:8,L11:12,L12:10},CAP={L09:40};
+const RECON="Reconciliation mismatch: 41 credit packs (312 credits) and 18 card-on-file tokens differ from Mindbody";
+const fresh=()=>({day:0,viewed:false,anyLive:false,fixed:false,approved:false,handoff:null,tpl:null,
+ sc:{locations:12,legacy_contracts:"Mindbody · ends 2027-02-28",data_volume:"48,200 members · 6 yrs history",payments_hardware:null,staff_by_role:{coach:86,front_desk:31,manager:12},brand_standards:"Brand book v3",decision_maker:null},
+ locs:L.map(([id,name,wave])=>({id,name,wave,status:wave?"pending":"configured",blocked:false,nudge:false,live:null,data:!wave,pay:!wave,champ:wave?null:"Ava R.",t:wave?{coach:0,front_desk:0,manager:0}:{coach:92,front_desk:95,manager:96},issue:null}))});
+let S=fresh(),P="onboarding";const loc=id=>S.locs.find(l=>l.id===id),empty=v=>v==null||(typeof v=="string"&&!v.trim());
+const dt=d=>new Date(Date.UTC(2026,11,14+d)).toLocaleDateString("en-GB",{day:"numeric",month:"short",timeZone:"UTC"});
+const gates=l=>{const f=[];if(!l.data)f.push("data_validated");if(!l.pay)f.push("payments_tested");if(!l.champ)f.push("champion_named");DEV.forEach(r=>{if(l.t[r]<TH)f.push(`training.${r} ${l.t[r]}%<${TH}%`)});return f};
+const ok=(t,s)=>({content:[{type:"text",text:t}],structuredContent:s,isError:false}),bad=(t,s={})=>({content:[{type:"text",text:t}],structuredContent:s,isError:true});
+const bump=e=>{const live=S.locs.filter(l=>l.status=="live");return live};
+const el=l=>S.day-l.live,activated=l=>l.status=="live"&&el(l)>=LAG[l.id],adopt=l=>l.status=="live"?Math.round(Math.min(CAP[l.id]||62,Math.max(0,el(l)*1.2))):0;
+const stable=w=>{const a=S.locs.filter(l=>l.wave==w);const n=a.filter(activated).length;return{ok:a.every(l=>l.status=="live")&&n/a.length>=.8,live:a.filter(l=>l.status=="live").length,activated:n,of:a.length}};
+const missing=()=>Object.entries(S.sc).filter(([,v])=>empty(v)).map(([k])=>k);
+function metrics(){const live=S.locs.filter(l=>l.status=="live"),n=live.length,pc=x=>Math.round(x*100);
+ const act=live.filter(activated).length,mat=live.filter(l=>el(l)>=30),a30=mat.filter(l=>LAG[l.id]<=30).length,ad=n?Math.round(live.reduce((s,l)=>s+adopt(l),0)/n):0;
+ const tr=Object.fromEntries(DEV.map(r=>[r,n?Math.round(live.reduce((s,l)=>s+l.t[r],0)/n):0])),tav=n?Math.round(DEV.reduce((s,r)=>s+tr[r],0)/3):0;
+ const actPct=n?pc(act/n):0,last=n?Math.max(...live.map(l=>l.live)):null;
+ return{day:S.day,live:n,pct_live:pc(n/12),last_live_day:last,mindbody_buffer_days:MB-(n==12?last:S.day),activated_now_pct:actPct,day30_activation:{eligible:mat.length,activated:a30,pct:mat.length?pc(a30/mat.length):null},member_app_adoption_pct:ad,training_by_role:tr,
+ health_score:Math.round(.4*actPct+.35*Math.min(100,ad/50*100)+.25*tav),health_weights:{activation_now:.4,app_adoption_vs_50pct_target:.35,training_completion:.25}}}
+function promises(){const m=metrics(),all=m.live==12;
+ const measuredDay=Math.min(S.day,90);
+ const cohort=S.locs.filter(l=>l.live!=null && l.live<=measuredDay);
+ const adoption=cohort.length?Math.round(cohort.reduce((sum,l)=>sum+Math.round(Math.min(CAP[l.id]||62,(measuredDay-l.live)*1.2)),0)/cohort.length):0;
+ return[{text:"12 studios live by day 75",value:`${m.live}/12`+(all?` · done day ${m.last_live_day}`:""),pct:m.live/12*100,st:all?(m.last_live_day<=75?"met":"miss"):S.day>75?"miss":S.day>60?"risk":"track"},
+ {text:"Member app adoption ≥ 50% by day 90",value:adoption+"%",pct:Math.min(100,adoption/50*100),st:cohort.length===12&&adoption>=50?"met":S.day>=90?"miss":S.day>=75?"risk":"track"}]}
+const sch=(p,req)=>({type:"object",properties:Object.fromEntries(Object.entries(p).map(([k,v])=>[k,{type:{s:"string",n:"integer",a:"array",o:"object"}[v]}])),required:req||Object.keys(p)});
+const A=["ae","onboarding"],O=["onboarding"],ALL=["ae","onboarding","csm"];
+const TOOLS=[
+{name:"scoping_get",stage:1,desc:"Read the pre-signature scoping sheet.",roles:ALL,ro:1,in:{deal_id:"s"},ex:{deal_id:"DEAL-2041"},run:()=>{const m=missing();return ok(`Scoping sheet: ${m.length?"missing "+m.join(", "):"complete"}.`,{scoping:S.sc,missing:m})}},
+{name:"scoping_update",stage:1,desc:"Co-fill scoping fields. Empty values are rejected.",roles:A,in:{deal_id:"s",fields:"o"},ex:{deal_id:"DEAL-2041",fields:{payments_hardware:"Stripe Terminal · 24 readers",decision_maker:"Elena Ruiz, COO"}},
+ run:({fields={}})=>{const k=Object.keys(fields),u=k.filter(x=>!(x in S.sc));if(u.length)return bad(`Unknown fields: ${u.join(", ")}`);const e=k.filter(x=>empty(fields[x]));if(e.length)return bad(`Rejected: ${e.join(", ")} must be non-empty.`,{invalid:e});Object.assign(S.sc,fields);S.approved=false;return ok(`Updated ${k.join(", ")}. Re-run scope_gate_evaluate.`,{updated:k})}},
+{name:"scope_gate_evaluate",stage:1,desc:"Onboarding sign-off. Blocks signature if scope is incomplete.",roles:O,in:{deal_id:"s"},ex:{deal_id:"DEAL-2041"},run:()=>{const m=missing();if(m.length)return ok(`BLOCKED. Deal cannot close. Missing: ${m.join(", ")}.`,{decision:"blocked",missing:m});S.approved=true;return ok("APPROVED by Onboarding (Jon K.). Deal may be signed.",{decision:"approved"})}},
+{name:"handoff_open",stage:2,desc:"Open the append-only Promise Log and book the 3-way call.",roles:A,in:{deal_id:"s",promises:"a",success_metrics:"a"},ex:{deal_id:"DEAL-2041",promises:["Overnight migration from Mindbody","Branded member app at pilot","Waitlist automation in all studios"],success_metrics:["12 studios live by day 75","Member app adoption ≥ 50% by day 90"]},
+ run:({promises=[],success_metrics=[]})=>{if(!S.approved)return bad("Rejected: scope gate not approved.");if(S.handoff)return bad("Rejected: Promise Log already exists and is append-only.");S.handoff={promises,success_metrics,call:"T+36h"};S.day=Math.max(S.day,2);return ok(`Promise Log created (${promises.length} promises, ${success_metrics.length} success metrics). 3-way call booked T+36h.`,S.handoff)}},
+{name:"readiness_check",stage:4,desc:"Evaluate go-live gates for a location.",roles:ALL,ro:1,in:{location_id:"s"},ex:{location_id:"L05"},run:({location_id})=>{const l=loc(location_id);if(!l)return bad(`Unknown location ${location_id}`);const f=gates(l);return ok(`${l.id}: ${f.length?"NOT READY · "+f.join("; "):"all gates pass"}.`+(l.issue?" "+l.issue:""),{failing:f,ready:!f.length})}},
+{name:"readiness_remediate",stage:4,desc:"training_nudge | payments_test | assign_champion | reconcile_data",roles:O,in:{location_id:"s",action:"s",value:"s"},req:["location_id","action"],ex:{location_id:"L09",action:"training_nudge"},
+ run:({location_id,action,value})=>{const l=loc(location_id);if(!l)return bad(`Unknown location ${location_id}`);
+  if(action=="training_nudge"){l.nudge=true;return ok(`Role-based video reminders sent to ${l.id}. Completion rises over days, so advance time to see it.`,{nudge:true})}
+  if(action=="payments_test"){l.pay=true;return ok(`$1 test charge and refund on ${l.id} terminals passed.`,{payments:true})}
+  if(action=="assign_champion"){l.champ=value||"Studio manager";return ok(`Named ${l.champ} as champion for ${l.id}.`,{champion:l.champ})}
+  if(action=="reconcile_data"){l.data=true;l.issue=null;return ok(`Re-ran migration for ${l.id}: packs, memberships and card tokens now match Mindbody.`,{data:true})}
+  return bad(`Unknown action ${action}`)}},
+{name:"go_live_location",stage:4,desc:"Cohort go-live. Server rejects any location failing a gate.",roles:O,destructive:1,in:{location_ids:"a"},ex:{location_ids:["L01"]},
+ run:({location_ids=[]})=>{if(!location_ids.length)return{rpcErr:"location_ids must contain at least 1 item"};
+  const R=location_ids.map(id=>{const l=loc(id);if(!l)return{id,status:"error",failing:["unknown"]};if(l.status=="live")return{id,status:"live",note:"already live"};
+   if(!l.wave&&!S.handoff)return{id,status:"blocked",failing:["handoff not completed"]};if(l.wave&&l.status!="configured")return{id,status:"blocked",failing:["not cloned from locked template"]};
+   const f=gates(l);if(f.length){if(!l.blocked)l.blockedSince=S.day;l.blocked=true;return{id,status:"blocked",failing:f}}return{id,status:"go"}});
+  R.filter(r=>r.status=="go").forEach(r=>{const l=loc(r.id);if(l.blocked)S.fixed=true;l.status="live";l.blocked=false;l.live=S.day;r.status="live";S.anyLive=true});
+  const lv=R.filter(r=>r.status=="live").length,b=R.filter(r=>r.status!="live");const t=`${lv}/${R.length} live on day ${S.day}.`+(b.length?" Blocked: "+b.map(x=>`${x.id} (${x.failing.join(", ")})`).join("; "):"");return b.length?bad(t,{results:R}):ok(t,{results:R})}},
+{name:"template_lock",stage:3,desc:"Freeze the brand template from the live pilot.",roles:O,destructive:1,in:{chain_id:"s",source_location:"s"},ex:{chain_id:"pulse-pilates",source_location:"L01"},
+ run:({source_location="L01"})=>{const l=loc(source_location);if(!l||l.status!="live")return bad("Rejected: pilot must be live before the template can be locked.");S.tpl={version:"v1",source:l.id};return ok(`Brand template v1 locked from ${l.id}.`,S.tpl)}},
+{name:"wave_clone",stage:3,desc:"Clone locked template into a wave. Prior wave must be stable.",roles:O,in:{chain_id:"s",wave:"n"},ex:{chain_id:"pulse-pilates",wave:1},
+ run:({wave})=>{if(!Number.isInteger(wave)||wave<1||wave>2)return{rpcErr:"wave must be 1 or 2"};if(!S.tpl)return bad("Rejected: no locked template.");
+  const s=stable(wave-1);if(!s.ok)return bad(`Rejected: ${wave==1?'pilot':'wave '+(wave-1)} not stable (${s.live}/${s.of} live, ${s.activated}/${s.of} activated; exit gate needs ≥ 80% activated).`,{exit_gate:s});
+  S.locs.filter(l=>l.wave==wave&&l.status=="pending").forEach(l=>{const c=CL[l.id];l.status="configured";l.data=!!c[0];l.pay=!!c[1];l.champ=c[2];l.t={coach:c[3],front_desk:c[4],manager:c[5]};if(!c[0])l.issue=RECON});
+  const bl=S.locs.filter(l=>l.wave==wave&&l.issue);return ok(`Wave ${wave} cloned from ${S.tpl.version}. ${wave==1?'Pilot':'Wave '+(wave-1)} exit gate passed (${s.activated}/${s.of} activated).`+(bl.length?` Migration check failed for ${bl.map(x=>x.id).join(", ")}.`:""),{wave,exit_gate:s})}},
+{name:"metrics_snapshot",stage:5,desc:"Day 1–90 instrumentation scored against the Promise Log.",roles:ALL,ro:1,in:{chain_id:"s"},ex:{chain_id:"pulse-pilates"},run:()=>{S.viewed=true;const m=metrics();return ok(`Day ${m.day}: ${m.live}/12 live, activation ${m.activated_now_pct}%, app adoption ${m.member_app_adoption_pct}%, health ${m.health_score}/100.`,{...m,promises:S.handoff?promises():[]})}},
+{name:"sim_advance_time",stage:5,desc:"Simulator control: move the clock forward.",roles:ALL,ro:0,in:{days:"n"},ex:{days:7},run:({days})=>{if(!Number.isInteger(days)||days<1||days>120)return{rpcErr:"days must be an integer from 1 to 120"};S.day+=days;S.locs.forEach(l=>{if(l.status=="configured"&&l.wave)DEV.forEach(r=>l.t[r]=Math.min(100,l.t[r]+(2+(l.nudge?5:0))*days))});return ok(`Advanced ${days} days to day ${S.day} (${dt(S.day)}).`,{day:S.day})}}];
+/* wire */
+let rid=0;const wire=document.getElementById("wire");
+function frame(k,o){const d=document.createElement("div");d.className="fr "+k;d.innerHTML='<span class="d"></span><pre></pre>';d.firstChild.textContent=(k=="req"?"→ client":k=="note"?"· host":"← server")+(o.method?"  "+o.method:"");d.lastChild.textContent=JSON.stringify(o,null,2);wire.appendChild(d);wire.scrollTop=wire.scrollHeight}
+const RES=[{uri:"chain://pulse-pilates/scoping-sheet",name:"Scoping sheet"},{uri:"chain://pulse-pilates/promise-log",name:"Promise Log"}],PR=["launch_plan","wave_standup","qbr_day90"].map(name=>({name}));
+function rpc(method,params){const id=++rid;frame("req",{jsonrpc:"2.0",id,method,params});let result,error;
+ if(method=="initialize")result={protocolVersion:"2025-06-18",capabilities:{tools:{listChanged:false},resources:{},prompts:{}},serverInfo:{name:"chain-launch",version:"2.0.0"}};
+ else if(method=="tools/list")result={tools:TOOLS.map(t=>({name:t.name,description:t.desc,inputSchema:sch(t.in,t.req),outputSchema:{type:"object"},annotations:t.ro?{readOnlyHint:true}:t.destructive?{readOnlyHint:false,destructiveHint:true,idempotentHint:true}:{readOnlyHint:false,destructiveHint:false}}))};
+ else if(method=="resources/list")result={resources:RES};else if(method=="prompts/list")result={prompts:PR};
+ else if(method=="tools/call"){const t=TOOLS.find(x=>x.name==params.name);if(!t)error={code:-32602,message:`Unknown tool: ${params.name}`};
+  else if(!t.roles.includes(P))result=bad(`403 insufficient_scope: ${t.name} needs ${t.roles.join(" or ")}. Current role: ${P}.`);
+  else{const a=params.arguments||{},types={s:x=>typeof x==="string",n:Number.isInteger,a:Array.isArray,o:x=>x!==null&&typeof x==="object"&&!Array.isArray(x)};
+  const invalid=typeof a!=="object" || Array.isArray(a) || (t.req||Object.keys(t.in)).some(k=>!(k in a))||Object.entries(a).some(([k,v])=>t.in[k]&&!types[t.in[k]](v));
+  const r=invalid?{rpcErr:"Required argument missing or incorrect type."}:t.run(a);if(r.rpcErr)error={code:-32602,message:r.rpcErr};else result=r}}
+ else error={code:-32601,message:"Method not found"};
+ frame(error||result.isError?"err":"res",error?{jsonrpc:"2.0",id,error}:{jsonrpc:"2.0",id,result});
+ return error?{isError:true,content:[{type:"text",text:error.message}]}:result}
+/* UI */
+const $=i=>document.getElementById(i),tr=$("tr");let sel=TOOLS[0].name;
+const say=(t,c)=>{const d=document.createElement("div");d.className=c||"a";d.textContent=t;tr.appendChild(d);tr.scrollTop=tr.scrollHeight};
+function callTool(n,a,say0){if(say0)say(say0);const r=rpc("tools/call",{name:n,arguments:a});say(`${n} → ${r.content[0].text}`,"r"+(r.isError?" e":""));render();return r}
+const STG=[["1 Scope gate",()=>S.approved,"Onboarding sign-off"],["2 Handoff",()=>!!S.handoff,"Promise Log and 3-way call"],["3 Pilot to waves",()=>!!S.tpl&&S.locs.some(l=>l.wave>0&&l.status=="live"),"Template locked, waves stable"],["4 Readiness gates",()=>S.fixed,"Blocked, fixed, retried"],["5 Day 1–90",()=>S.viewed,"Scored against promises"]];
+const barH=(r,v)=>`<div class="bar"><span>${r.replace("_"," ")}</span><div class="bt"><i class="${v<TH?"lo":""}" style="width:${v}%"></i></div><span class="mono">${v}</span></div>`;
+function render(){
+ $("stages").innerHTML=STG.map(([n,f,s])=>`<div class="stage ${f()?"done":""}"><b>${n}</b><span>${f()?"✓ ":""}${s}</span></div>`).join("");
+ const nl=S.locs.filter(l=>l.status=="live").length;$("dayLbl").textContent=`Day ${S.day} · ${dt(S.day)} · ${nl}/12 live`;
+ $("runway").innerHTML=`<div class="track"><div class="fill" style="width:${Math.min(100,S.day)}%"></div></div><div class="cliff" style="left:${MB}%"><span>Legacy contract ends · 28 Feb</span></div>`+S.locs.filter(l=>l.live!=null).map(l=>`<div class="dot ${l.wave?"":"p"}" style="left:${Math.min(100,l.live)}%" title="${l.id} live day ${l.live}"></div>`).join("");
+ const nm=["Pilot · white-glove","Wave 1","Wave 2"];
+ $("board").innerHTML=[0,1,2].map(w=>`<div class="wave"><h3>${nm[w]}</h3><div class="locs">`+S.locs.filter(l=>l.wave==w).map(l=>{const st=l.status=="live"?"live":l.blocked?(gates(l).length?"blocked":"ready"):l.status,pe=l.status=="pending",c=(t,v)=>`<span class="g ${pe?"na":v?"":"no"}">${t}</span>`;
+  const low=DEV.find(r=>l.t[r]<TH&&!pe),mods=low?MODS[low].slice(Math.floor(l.t[low]/34)):[];
+  return`<div class="loc ${st}"><div class="nm"><span>${l.id}</span><span class="pill ${st}">${st==="ready"?"ready to retry":st}</span></div><div class="sub">${l.name}</div><div class="chips">${c("data",l.data)}${c("pay",l.pay)}${c("champion",!!l.champ)}</div>${pe?'<div class="sub">awaiting rollout wave</div>':DEV.map(r=>barH(r,l.t[r])).join("")}${l.issue&&!l.data?`<div class="mods">${l.issue}</div>`:""}${mods.length?`<div class="mods">${low.replace("_"," ")} still owes: ${mods.join(", ")}</div>`:""}</div>`}).join("")+`</div></div>`).join("");
+ const m=metrics();
+ const names={met:"Met",track:"In progress",risk:"At risk",miss:"Missed"};
+ $("score").innerHTML=promises().map(p=>{
+   const state=S.handoff?p.st:"pending";
+   return `<div class="sc"><span class="st ${state}">${names[state]||"Proposed"}</span><p>${p.text}</p><strong>${S.handoff?p.value:"—"}</strong></div>`;
+ }).join("");
+ const waiting=S.locs.filter(l=>l.status==="configured" && l.wave && gates(l).length);
+ const ready=S.locs.filter(l=>l.blocked && !gates(l).length);
+ $("gateCount").textContent=`${m.live}/12 live · ${waiting.length} with open checks · ${ready.length} cleared for retry`;
+ const decision=nextDecision(m,waiting,ready);
+ $("decisionLabel").textContent=decision[0];
+ $("decisionTitle").textContent=decision[1];
+ $("decisionBody").textContent=decision[2];
+ renderExec();
+}
+function nextDecision(m,waiting,ready){
+ const fields=missing();
+ if(!S.approved && fields.length) return ["Owner · Account Executive","Hold signature until scope is complete.", "Confirm "+fields.map(k=>({payments_hardware:"payment hardware",decision_maker:"the buyer who can sign off"}[k]||k.replaceAll("_"," "))).join(" and ")+". Onboarding then approves the scope."];
+ if(!S.approved) return ["Owner · Onboarding lead","Review the completed scope.","Sales has supplied the missing details. Confirm delivery can support the commitments before signature."];
+ if(!S.handoff) return ["Owner · Account Executive","Bring the buyer and Onboarding together.","Record what was sold, agree how success will be measured and book the three-way handoff."];
+ if(waiting.length){
+  const l=waiting[0];let owner,issue,action;
+  if(!l.data){owner="Migration lead";issue="Member balances do not match.";action="Reconcile 41 credit packs and 18 saved-card tokens before cutover."}
+  else if(!l.pay){owner="Onboarding lead";issue="Payments still need testing.";action="Run a test charge and refund before opening the front desk."}
+  else if(!l.champ){owner="Studio operator";issue="A studio champion is missing.";action="Name the person who will own launch-day decisions."}
+  else {const role=DEV.find(r=>l.t[r]<TH);owner="Studio training lead";issue="Training is below the launch threshold.";action=`Coach the ${role.replace("_"," ")} team from ${l.t[role]}% to at least ${TH}% before release.`;}
+  return ["Owner · "+owner,issue,l.name+". "+action+(waiting.length>1?` ${waiting.length} studios have open checks.`:"")];
+ }
+ if(ready.length) return ["Owner · Onboarding lead","The fix is in. Confirm the launch.","All checks now pass at "+ready.map(l=>l.name).join(", ")+". Retry go-live and verify the studio changes to live."];
+ if(!m.live) return ["Owner · Onboarding lead","Launch the Austin pilot.","Verify the pilot at South Congress before using its setup for the other eleven studios."];
+ if(m.live<12) return ["Owner · Onboarding lead",m.live<6?"Release Wave 1 when the pilot is stable.":"Release Wave 2 when Wave 1 is stable.",`${m.live} of 12 studios are live. All sites in the prior wave must be live and at least 80% activated before the next wave opens.`];
+ const buffer=m.mindbody_buffer_days;
+ const weak=S.locs.filter(l=>adopt(l)<50);
+ return ["Owner · Customer Success",S.day>=90?"Review the outcome with the buyer.":"Move from rollout to adoption.",`All 12 live on day ${m.last_live_day}, ${Math.abs(buffer)} days ${buffer<0?"after":"before"} Mindbody expiry. `+(S.day>=90&&weak.length===1?`${weak[0].name} is at ${adopt(weak[0])}% app adoption. Agree a recovery plan with its champion.`:`Review member app adoption against the 50% day-90 target.`)];
+}
+const STN=["Scoping","Handoff","Implementation","Ready to go-live","Live · stabilizing"];
+const BASE=[
+{n:"Peak Performance Clubs",l:40,arr:540,o:"Dana W.",s:2,d:33,c:"red",stuck:19,b:"Champion left; manager training at 54%",ask:"Exec sponsor call with their COO to name a new champion"},
+{n:"Harbor Barre",l:15,arr:190,o:"Ravi K.",s:2,d:58,c:"red",stuck:21,b:"Mindbody export incomplete; no reply for 3 weeks",ask:"AE to escalate through the signing contact"},
+{n:"Iron & Oak Fitness",l:28,arr:312,o:"Jon K.",s:2,d:41,c:"amber",stuck:6,b:"Card readers arrive 9 days late",ask:"None yet; watch wave 2 start date"},
+{n:"Summit Climbing",l:6,arr:74,o:"Maya R.",s:0,d:70,c:"amber",stuck:8,b:"Decision-maker not named in scoping sheet",ask:"AE to confirm before signature"},
+{n:"Coastal Spa Group",l:22,arr:260,o:"Priya S.",s:1,d:64,c:"green",stuck:0,b:"3-way handoff call booked",ask:""},
+{n:"Riverbend Wellness",l:11,arr:128,o:"Jon K.",s:3,d:14,c:"amber",stuck:3,b:"2 studios still need a payment test",ask:""},
+{n:"Lotus Yoga Collective",l:9,arr:96,o:"Priya S.",s:3,d:6,c:"green",stuck:0,b:"All gates green",ask:""},
+{n:"Studio Nine",l:4,arr:48,o:"Priya S.",s:4,d:-12,c:"green",stuck:0,b:"Day 12; activation on plan",ask:""}];
+function portfolioDate(){return dt(S.day)+" "+new Date(Date.UTC(2026,11,14+S.day)).getUTCFullYear()}
+function pulse(){const nl=S.locs.filter(l=>l.status=="live").length,cf=S.locs.filter(l=>l.status=="configured"&&l.wave),bl=S.locs.filter(l=>l.blocked),rd=cf.length&&cf.every(l=>!gates(l).length);
+ const s=!S.approved?0:!S.handoff?1:nl==12?4:rd?3:2,m=metrics();let c="green",b="On plan";
+ if(bl.length){const open=bl.filter(l=>gates(l).length);c=open.length?"red":"amber";b=open.length?`${open.length} studio(s) held for readiness checks`:"Checks passed; awaiting go-live retry"}
+ else if(!S.approved){c=S.day>0?"amber":"green";b="Scope gate open"}else if(cf.some(l=>l.issue&&!l.data)){c="amber";b="Data reconciliation open"}
+ else if(nl==12)b=`${m.mindbody_buffer_days} days between cutover and Mindbody expiry`;else if(S.handoff&&nl<12&&!bl.length)b=`${nl}/12 live`;
+ return{n:"Pulse Pilates Co.",l:12,arr:144,o:"Jon K.",s,d:nl==12?-(S.day-m.last_live_day):75-S.day,c,stuck:bl.length?S.day-Math.min(...bl.map(l=>l.blockedSince??S.day)):0,b,ask:bl.length?"Onboarding to remediate and retry":""}}
+const accts=()=>[pulse(),...BASE],COL={green:"var(--live)",amber:"var(--amb)",red:"var(--blk)"};
+function renderExec(){const A=accts();
+ $("pipe").innerHTML=STN.map((n,i)=>{const a=A.filter(x=>x.s==i).sort((x,y)=>(x.c=="red"?0:x.c=="amber"?1:2)-(y.c=="red"?0:y.c=="amber"?1:2)||x.d-y.d);
+  return`<div class="col"><h3>${n}<span>${a.length} · $${a.reduce((s,x)=>s+x.arr,0)}k</span></h3>`+(a.map(x=>`<div class="ac ${x.c}"><div class="nm"><span>${x.n}</span><span class="dd" style="color:${COL[x.c]}">${x.d>=0?x.d+"d to go-live":"live "+-x.d+"d"}</span></div><div class="sub">${x.l} studios · $${x.arr}k ARR · ${x.o}</div><div class="b">${x.stuck?`Stuck ${x.stuck}d · `:""}${x.b}</div></div>`).join("")||'<div class="sub" style="padding:6px">Nothing here</div>')+"</div>"}).join("");
+ const inf=A.filter(x=>x.s<4),red=A.filter(x=>x.c=="red"),amb=A.filter(x=>x.c=="amber"),risk=[...red,...amb].reduce((s,x)=>s+x.arr,0),avg=Math.round(inf.reduce((s,x)=>s+x.d,0)/inf.length);
+ $("wkLbl").textContent="Scenario date · "+portfolioDate()+"";
+ $("k4").innerHTML=[[inf.length,"accounts in flight"],[inf.reduce((s,x)=>s+x.l,0)-(pulse().s<4?metrics().live:0),"studios awaiting go-live¹"],["$"+risk+"k","modeled ARR on flagged accounts ("+(red.length+amb.length)+" accounts)"],[avg+"d","avg days to go-live"]].map(([b,s])=>`<div><b>${b}</b><span>${s}</span></div>`).join("");
+ const wl=[...red,...amb];
+ $("worry").innerHTML=`<b>What to worry about</b><ul>${wl.map(x=>`<li><span class="sv" style="background:${COL[x.c]}"></span><b>${x.n}</b> (${x.d>=0?x.d+"d to go-live":"live"}, $${x.arr}k): ${x.b}${x.stuck?`, stuck ${x.stuck}d`:""}.${x.ask?` <i>Ask: ${x.ask}.</i>`:""}</li>`).join("")||"<li>Nothing flagged this week.</li>"}</ul>`;
+ const lv=A.filter(x=>x.s>=3);
+ $("wkr").innerHTML=`<b>This week</b><ul><li>${lv.length} accounts at or past ready-to-launch: ${lv.map(x=>x.n).join(", ")}.</li><li>Every go-live passed all four gates: data, payments, champion, training.</li><li>Pulse Pilates: ${S.locs.filter(l=>l.status=="live").length}/12 studios live, day ${S.day}.</li></ul><b>Decisions needed</b><ul><li>${red.length?`Review open requests for ${red.map(x=>x.n).join(" and ")}`:"None this week"}.</li><li>Approve extra onboarding capacity if wave starts for the two largest accounts overlap.</li></ul>`}
+function sumText(){const A=accts();return"Onboarding portfolio review · "+portfolioDate()+"\n"+A.filter(x=>x.c!="green").map(x=>`- ${x.n} (${x.d}d to go-live, $${x.arr}k): ${x.b}${x.ask?". Ask: "+x.ask:""}`).join("\n")}
+$("cp").onclick=async()=>{try{await navigator.clipboard.writeText(sumText());$("cp").textContent="Copied"}catch(e){$("cp").textContent="Copy failed"}setTimeout(()=>$("cp").textContent="Copy as text",1500)};
+function renderTools(){const e=$("tools");e.innerHTML="";TOOLS.forEach(t=>{const b=document.createElement("button");b.className="tool";b.setAttribute("aria-pressed",t.name==sel);b.innerHTML="<code class=mono></code><small></small>";b.firstChild.textContent=t.name+(t.destructive?" ⚠":"");b.lastChild.textContent=`Stage ${t.stage} · ${t.desc}`;b.onclick=()=>{sel=t.name;$("args").value=JSON.stringify(t.ex,null,2);renderTools()};e.appendChild(b)});$("sel").textContent=sel;$("tc").textContent=TOOLS.length}
+const SC=[["A 12-studio chain is about to sign. Reading the scoping sheet first.","scoping_get",{deal_id:"DEAL-2041"},"ae"],
+["Onboarding runs the scope gate.","scope_gate_evaluate",{deal_id:"DEAL-2041"},"onboarding"],
+["The AE tries to pass blank values to get it through.","scoping_update",{deal_id:"DEAL-2041",fields:{payments_hardware:"",decision_maker:""}},"ae"],
+["Blank values are rejected. Filling real ones.","scoping_update",TOOLS[1].ex,"ae"],
+["Re-running the gate.","scope_gate_evaluate",{deal_id:"DEAL-2041"},"onboarding"],
+["Signed. The sales-cycle Promise Log becomes the CS plan.","handoff_open",TOOLS[3].ex,"ae"],
+["Twelve days of pilot build.","sim_advance_time",{days:12},"onboarding"],
+["The AE tries to take the pilot live.","go_live_location",{location_ids:["L01"]},"ae"],
+["Only Onboarding holds the go-live scope.","go_live_location",{location_ids:["L01"]},"onboarding"],
+["Four days of stable pilot. Locking the template.","sim_advance_time",{days:4},"onboarding"],["","template_lock",{chain_id:"pulse-pilates",source_location:"L01"},"onboarding"],
+["Cloning wave 1 once the pilot has activated.","sim_advance_time",{days:3},"onboarding"],["","wave_clone",{chain_id:"pulse-pilates",wave:1},"onboarding"],
+["Cohort go-live for wave 1.","go_live_location",{location_ids:["L02","L03","L04","L05","L06"]},"onboarding"],
+["L05’s migration does not reconcile. Re-running it.","readiness_remediate",{location_id:"L05",action:"reconcile_data"},"onboarding"],["","go_live_location",{location_ids:["L05"]},"onboarding"],
+["Wave 2 is next. Trying to clone it now.","wave_clone",{chain_id:"pulse-pilates",wave:2},"onboarding"],
+["Wave 1 is not stable yet. Waiting two weeks.","sim_advance_time",{days:14},"onboarding"],["","wave_clone",{chain_id:"pulse-pilates",wave:2},"onboarding"],
+["Cohort go-live for wave 2. Expect blocks.","go_live_location",{location_ids:["L07","L08","L09","L10","L11","L12"]},"onboarding"],
+["L08 never ran a payment test.","readiness_remediate",{location_id:"L08",action:"payments_test"},"onboarding"],
+["L09 coaches are at 62%. Sending the short-video nudge.","readiness_remediate",{location_id:"L09",action:"training_nudge"},"onboarding"],
+["L11 has no champion.","readiness_remediate",{location_id:"L11",action:"assign_champion",value:"Carla D. (Studio manager)"},"onboarding"],
+["Waiting three days for L09 coaches to finish.","sim_advance_time",{days:3},"onboarding"],["","go_live_location",{location_ids:["L08","L09","L11"]},"onboarding"],
+["Fast-forwarding to day 90 for the scoreboard.","sim_advance_time",{days:52},"csm"],["Scoring the launch against the Promise Log.","metrics_snapshot",{chain_id:"pulse-pilates"},"csm"]];
+let step=0,timer=null;
+function next(){if(step>=SC.length){stop();return}const[n,t,a,r]=SC[step++];P=r;$("persona").value=r;callTool(t,a,n||null);if(step>=SC.length)stop()}
+function stop(){clearInterval(timer);timer=null;const d=step>=SC.length;$("play").textContent=d?"Replay walkthrough":step?"Resume walkthrough":"Run walkthrough";$("play").disabled=false;$("step").disabled=d}
+$("play").onclick=()=>{if(timer){stop();return}if(step>=SC.length)$("reset").click();timer=setInterval(next,1900);$("play").textContent="Pause";next()};
+$("step").onclick=()=>{if(timer)stop();next()};
+$("wk").onclick=()=>{P=$("persona").value;callTool("sim_advance_time",{days:7})};
+$("reset").onclick=()=>{clearInterval(timer);timer=null;S=fresh();step=0;rid=0;wire.innerHTML="";tr.innerHTML="";P="onboarding";boot()};
+$("persona").onchange=e=>{P=e.target.value};
+$("call").onclick=()=>{let a;try{a=JSON.parse($("args").value||"{}")}catch(e){say("Invalid JSON: "+e.message,"r e");return}P=$("persona").value;callTool(sel,a)};
+const TABS=[["cmd","Account rollout"],["exe","Portfolio review"]],tl=document.querySelector(".tabs");
+TABS.forEach(([k,n],i)=>{const b=document.createElement("button");b.id="t-"+k;b.role="tab";b.textContent=n;b.setAttribute("aria-controls","p-"+k);b.setAttribute("aria-selected",!i);b.tabIndex=i?-1:0;b.onclick=()=>pick(i);tl.appendChild(b)});
+function pick(i){[...tl.children].forEach((b,j)=>{b.setAttribute("aria-selected",i==j);b.tabIndex=i==j?0:-1;$("p-"+TABS[j][0]).hidden=i!=j});tl.children[i].focus()}
+tl.onkeydown=e=>{const c=[...tl.children],i=c.indexOf(document.activeElement);if(e.key=="ArrowRight")pick((i+1)%TABS.length);if(e.key=="ArrowLeft")pick((i+TABS.length-1)%TABS.length)};
+function boot(){P="onboarding";$("persona").value=P;rpc("initialize",{protocolVersion:"2025-06-18",clientInfo:{name:"emulator-host",version:"2.0"},capabilities:{}});frame("note",{method:"notifications/initialized"});rpc("tools/list",{});rpc("resources/list",{});
+ sel=TOOLS[0].name;$("args").value=JSON.stringify(TOOLS[0].ex,null,2);$("play").disabled=false;$("step").disabled=false;stop();renderTools();render();
+ say("Connected to chain-launch. Replay the scenario, step through it, change persona, or call any tool by hand. This prototype runs locally in your browser.")}
+boot();
+</script></body></html>
